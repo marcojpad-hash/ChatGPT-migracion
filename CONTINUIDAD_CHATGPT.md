@@ -512,3 +512,9 @@ Nota de vigencia: el resumen U6 del corte 22-nov-2026 quedó desactualizado resp
 - Radar final commit 5e537e91f0bf4eadd25b21c5c5eadf9067da01a8; control de cola final commit f3c8d19b31ddad5a4247873ef3fd7eacacbc9b49. Incluyen errores exactos de RSS, respaldo HTML de Trends, mismatch de selector y evidencia de estado Grok.
 - CodeQL automático del commit del storyboard: run 46115595793 SUCCESS. Runs de documentación 46115611009 y 46115666229 seguían in_progress al último chequeo; CodeQL no sustituye validador estructural ni DOI/Crossref.
 - El validador estructural real no se ejecutó por error de DNS al clonar (Could not resolve host: github.com). No se atribuye PASS estructural ni DOI; no hay promoción.
+
+## 2026-12-01 — Continuidad del operador
+
+- **CAPCOT:** radar y auditoría de cola actualizados en la rama `feature/capcot-video-discovery-continuity`. Evidencia y fuentes: `docs/briefs/2026-12-01_RADAR_CAPCOT.md` (commit `2d0522214df63786347ff788dc16959fa8b52bd0`) y `docs/briefs/2026-12-01_CONTROL_COLA.md` (commit `c8628fde23a20e9c2df82985f6668c66166ed65c`). Se añadieron cinco candidatos científicos recientes; tres tienen página primaria accesible y dos permanecen `PENDING_SOURCE`. No se creó storyboard ni se promovió cola por slots ocupados/conflictos y ausencia de confirmación individual de Grok.
+- **GitHub:** se volvió a consultar la instalación de `marcojpad-hash` (11 repositorios visibles) y la segunda cuenta conectada (sin instalaciones/repositorios visibles). Ocho repositorios quedaron clasificados como adicionales y de solo lectura; no se escribieron repositorios adicionales.
+- **Motor U7:** solo lectura. Persiste la discrepancia ya registrada en la auditoría de visibilidad: el repositorio aparece público mientras documentación de arranque lo describe como privado. No se copiaron datos operativos ni se escribieron casos en ese repositorio.
