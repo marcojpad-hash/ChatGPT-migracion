@@ -567,3 +567,17 @@ Nota de vigencia: el resumen U6 del corte 22-nov-2026 quedó desactualizado resp
 - La discrepancia de privacidad permanece: `motor-u6-storage` es públicamente visible, aunque la política documental lo describe como privado. No se escribió en U7 ni en repositorios adicionales.
 
 **Clasificación:** EJECUTADO = consultas GitHub, lecturas de archivos, inventario y lectura de Actions/issue; VERIFICADO = commit/control CAPCOT c61008d y resultados de consultas; INFERENCIA = no asignar slot 23:30 hasta completar reconciliación; PENDIENTE = Crossref REST/validador local CAPCOT, auditoría de todos los storyboards históricos y salidas, ejecución local de suite U7, custodia independiente y resolución de visibilidad U7.
+
+
+## Run operador — 2026-12-03, corte 17:56 CDMX
+
+Detalle verificable: [reportes/2026-12-03_OPERACION_AUTONOMA_1756.md](reportes/2026-12-03_OPERACION_AUTONOMA_1756.md).
+
+- **CAPCOT:** se inspeccionó el paquete Bennu en la rama de trabajo. La copia de cola ya tiene programación privada a las 17:15 CDMX; no se duplicó, canceló ni redispatchó. El estado individual Grok devuelve 404: `RECEPCION_GROK_NO_CONFIRMADA`. La ruta anidada no coincide con el selector de JSON planos del workflow.
+- **Corrección mecánica:** commit CAPCOT `b25682a809ffd250d070e7973255a086f84a967d` en `proyectos/2026-12-03_bennu-fosfoesteres/storyboard.json`: eliminadas rutas de medios, `approved_assets=[]`, export `NOT_GENERATED`, publicación `PENDIENTE_DECISION_GROK`. Lectura de vuelta confirmada. El borrador conserva 8 escenas y 150 palabras; no apto para handoff, sin QA narrativo independiente y sin validador estructural ejecutado.
+- **Investigación:** se confirmó en la fuente primaria el artículo de tardígrados publicado el 2-dic-2026 (Nature, DOI 10.1038/s41586-026-11365-y). No se declaró verificación Crossref. No se duplicó el radar ni se asignó slot.
+- **U7:** contratos, tablero, protocolo, CEB y issue #465 consultados. No hubo cohorte nueva con custodia independiente; cero corridas nuevas declaradas. No se ejecutó suite local ni Actions.
+- **Privacidad:** el inventario GitHub muestra `motor-u6-storage` como público pese a la documentación de privacidad que lo describe privado. No se escribió en U7 ni en repositorios adicionales.
+- **Inventario:** `marcojpad-hash` devolvió 11 repositorios; `marcosabines-hash`, cero. Ocho repositorios no principales permanecen DESCUBIERTO_ADICIONAL / solo lectura.
+
+Clasificación: EJECUTADO = consultas y corrección mecánica; VERIFICADO = commit CAPCOT y lectura de vuelta; INFERENCIA = selector de workflow incompatible con ruta anidada; PENDIENTE = QA narrativo independiente, validación estructural/Crossref, auditoría histórica completa, estado Grok, cohorte U7 y discrepancia de privacidad.
