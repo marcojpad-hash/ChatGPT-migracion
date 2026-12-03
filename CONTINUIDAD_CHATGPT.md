@@ -526,3 +526,23 @@ Nota de vigencia: el resumen U6 del corte 22-nov-2026 quedó desactualizado resp
 - **Acciones CAPCOT main:** el run Semgrep `47154703181` falló con 40 hallazgos bloqueantes; Gitleaks `47154703386` y Push `47154702481` finalizaron SUCCESS. El log de Semgrep no identifica en esta revisión los archivos concretos de los hallazgos; no se atribuye corrección.
 - **GitHub:** la conexión `marcojpad-hash` devolvió 11 repositorios visibles y una instalación con selección all. La conexión `marcosabines-hash` devolvió cero repositorios y cero instalaciones. Además de los tres repositorios principales, los repositorios adicionales visibles son `orquestador-central`, `red-teaming-safety-u6`, `agente-cero-costo`, `baterias-tokens`, `baterias-memoria`, `memoria-compartida`, `microserie-heredera-sadtalker` y `microserie-heredera-voces`; se mantienen en solo lectura salvo las consultas obligatorias de contratos y memoria.
 - **Límite de sincronización:** no se replican detalles operativos del motor en esta continuidad mientras persista la discrepancia entre la visibilidad pública observada del repositorio del motor y su política documental de privacidad. Su fuente especializada conserva la autoridad.
+
+
+## Run operador — 2026-12-03, corte posterior a 13:57 CDMX
+
+### CAPCOT
+- Se releyó el control del 3-dic y se detectó un paquete adicional Bennu en `main`, commit `4bc4f20c78627db0a7897ac8b9f39aaa1997a451`. `programacion.json` fija YouTube/TikTok en privado para 17:15 CDMX; se clasificó `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR` y posible `CONFLICTO_DE_SLOT_ENTRE_RAMAS`. El estado Grok individual devuelve 404: `RECEPCION_GROK_NO_CONFIRMADA`.
+- El storyboard de main tiene 8 escenas, 147 palabras, ocho `asset_filename` y `export.filename`; no contiene `narrative_qa`. No cumple el mínimo de 170 palabras y no tiene QA narrativo independiente demostrable. No se tocó main ni se promovió/redispatchó.
+- La ruta anidada `cola/entrada/<id>/storyboard.json` no coincide con el selector plano del workflow (`cola/entrada/*.json`). Hallazgo registrado y leído de vuelta en feature: control cola commit `c51c9fc4a9f8a4ae19d907abb832c3b82685b72c`. No se modificó producción.
+
+### Motor U7 (slug histórico U6)
+- La orden #465 sigue abierta. Su comentario operativo más reciente (2026-12-02) acredita un caso exploratorio Andrew Ng completado y artefacto auditado, pero no cohorte ciega: **0 casos independientes F007 certificables** en ese corte. No se contó como n independiente.
+- Se inspeccionó `preparar_entrada_solo.py` y su suite: la API no recibe destinos; la prueba verifica que solo se escriban `entrada.json` y `entrada.sha256`, rechaza fuentes secundarias, campos de desenlace, IDs/sujetos duplicados y traversal. **Código y pruebas inspeccionados; suite no ejecutada en este run.** No se preparó lote ni se incrementó n.
+- La gate Z90 en rama activa declara `Z90_BIRTH_DEATH_WINDOWS_V2_20261123`, calcula Z90 desde nacimiento/muerte y comprueba cortes extremos/ventanas; la propia gate advierte que no puede probar independencia del custodio ni acumulación semántica de contenido.
+- Se confirmó de nuevo que `motor-u6-storage` aparece público aunque los documentos de memoria lo describen privado. Por la política de minimización/privacidad no se escribió información operativa nueva en ese repositorio ni se actualizó `DELEGACIONES.md`. Se consultaron #465 y sus comentarios en solo lectura.
+
+### Conexiones y repositorios
+- Listado actual: cuenta `marcojpad-hash`, 11 repositorios visibles: `motor-u6-storage`, `capcot-capsulas-imaginantes`, `ChatGPT-migracion`, `orquestador-central`, `red-teaming-safety-u6`, `agente-cero-costo`, `baterias-tokens`, `baterias-memoria`, `memoria-compartida`, `microserie-heredera-sadtalker`, `microserie-heredera-voces`. Cuenta `marcosabines-hash`: cero repositorios devueltos. Los ocho no principales se mantienen como adicionales/solo lectura; no se modificaron.
+- Se leyó el contrato multi-modelo de `orquestador-central` en solo lectura. El archivo `CAPACIDADES_MODELOS.md` solicitado no se encontró en la raíz (404); no se asumió su contenido.
+
+**Clasificación del run:** CAPCOT control = EJECUTADO y VERIFICADO por lectura de vuelta; U7 = inspección documental, sin ejecución de test ni corrida; cuenta/repo = consulta ejecutada. Pendientes: auditoría integral CAPCOT (incluidos 12 IDs y Actions/logs), resolver discrepancia de privacidad antes de nuevas escrituras U7, fuente primaria apta y entrega custodial independiente para casos nuevos.
