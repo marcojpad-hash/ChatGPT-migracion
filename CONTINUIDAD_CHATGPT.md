@@ -546,3 +546,24 @@ Nota de vigencia: el resumen U6 del corte 22-nov-2026 quedó desactualizado resp
 - Se leyó el contrato multi-modelo de `orquestador-central` en solo lectura. El archivo `CAPACIDADES_MODELOS.md` solicitado no se encontró en la raíz (404); no se asumió su contenido.
 
 **Clasificación del run:** CAPCOT control = EJECUTADO y VERIFICADO por lectura de vuelta; U7 = inspección documental, sin ejecución de test ni corrida; cuenta/repo = consulta ejecutada. Pendientes: auditoría integral CAPCOT (incluidos 12 IDs y Actions/logs), resolver discrepancia de privacidad antes de nuevas escrituras U7, fuente primaria apta y entrega custodial independiente para casos nuevos.
+
+
+## Run operador — 2026-12-03, revalidación posterior 16:01 CDMX
+
+### Inventario GitHub y autoridad
+- Se consultaron ambas conexiones e instalaciones. `marcojpad-hash` devuelve una instalación (ID técnico 174841554, selección `all`) y 11 repositorios: 10 públicos y `red-teaming-safety-u6` privado. `marcosabines-hash` devuelve cero instalaciones y cero repositorios.
+- Los tres repositorios principales son CAPCOT, motor-u6-storage y ChatGPT-migracion. Los otros ocho quedan DESCUBIERTO_ADICIONAL / solo lectura: orquestador-central, red-teaming-safety-u6, agente-cero-costo, baterias-tokens, baterias-memoria, memoria-compartida y las dos microseries. No se escribieron repositorios adicionales.
+
+### CAPCOT
+- Se leyó de vuelta el control `docs/briefs/2026-12-03_CONTROL_COLA.md` en feature, blob `dd5eb3b20e4cab0d1d34e4011228e46240fa1155`. El commit `c61008dc7cc5375b3a9d5a5d674cf99db9c2938b` completa el corte de auditoría 15:16 CDMX: árbol recursivo de 1,392 entradas; cero proyectos/cola/handoffs del 3-dic en feature; selector plano de dispatch; backlog reciente; 12 storyboards del lote 5–7 nov; estados individuales sin recepción confirmada; PRs abiertos y Actions.
+- Los dos PASS del lote de noviembre (Venus 88 y arena 94) no son aptos para promoción sin compuerta estructural y DOI. Diez de doce son FAIL. Los tres proyectos del 3-dic presentes en main son Xin Xin (12:00), Bennu (17:15) y Milgram (18:00), todos con procesamiento/programación preexistente; ninguno se redispatcha. Bennu tiene storyboard de 147 palabras, assets/export referenciados y no narrative_qa. No se modificó main.
+- Actions consultadas: CodeQL de PR #3 SUCCESS en SHA `c51c9fc4a9f8a4ae19d907abb832c3b82685b72c`; en main, Semgrep run `47154703181` FAILURE, Gitleaks y CodeQL SUCCESS. Estos checks no validan storyboards ni DOI. No se dispararon workflows.
+- El RSS script configura ScienceDaily, Phys.org, NASA, ESA, Nature, EurekAlert, SINC, UNAM Global y Google Trends MX. No se ejecutó el script ni se atribuyó ingesta RSS. Google Trends oficial fue consultado como respaldo; no se asignó slot ni se creó storyboard porque los tres proyectos del día ya ocupan producción en main y el slot fijo 23:30 exige reconciliación adicional con rotación/historial.
+
+### Motor U7 (slug histórico U6)
+- Se detectó una corrección de autoridad documental: `alterno/cameo-pesos/CONTRATO_OPERATIVO_RAMA_VIGENTE.md` es un documento archivado que remite a `docs/CONTRATOS_OPERATIVOS_V7.md`; este último es la única autoridad contractual vigente (consolidación 2026-11-26). No usar el archivo archivado como contrato activo.
+- Issue #465 continúa abierto. El comentario más reciente sigue siendo el acuse del 2-dic: un caso exploratorio Andrew Ng con artefacto auditado; 0 casos F007 independientes certificados. No hay entrega custodial nueva en los comentarios recientes consultados. No se preparó ni ejecutó caso nuevo.
+- Actions run `47170862367` (auditoría programada en main) terminó SUCCESS; job `auditar` y sus pasos completaron. Es auditoría de corridas, no una corrida empírica nueva. La suite entry-only no se ejecutó localmente en este run.
+- La discrepancia de privacidad permanece: `motor-u6-storage` es públicamente visible, aunque la política documental lo describe como privado. No se escribió en U7 ni en repositorios adicionales.
+
+**Clasificación:** EJECUTADO = consultas GitHub, lecturas de archivos, inventario y lectura de Actions/issue; VERIFICADO = commit/control CAPCOT c61008d y resultados de consultas; INFERENCIA = no asignar slot 23:30 hasta completar reconciliación; PENDIENTE = Crossref REST/validador local CAPCOT, auditoría de todos los storyboards históricos y salidas, ejecución local de suite U7, custodia independiente y resolución de visibilidad U7.
