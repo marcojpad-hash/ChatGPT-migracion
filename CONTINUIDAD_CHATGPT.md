@@ -638,3 +638,9 @@ Clasificación: EJECUTADO = consultas y corrección mecánica; VERIFICADO = comm
 - **VERIFICADO:** commit CAPCOT `15c0286480dea62b52e2579678847e583e6d1262` y blob de lectura de vuelta `a7428e0d14969a653d139f0c79cb7f0d54050f4f`.
 - **INFERENCIA:** no existe transición segura a handoff ni asignación de slot con la evidencia de producción/programación y la reconciliación parcial disponible.
 - **PENDIENTE:** barrido individual restante de proyectos/salidas/historial CAPCOT; ejecución de validador estructural y Crossref; conciliación completa de slots; custodia independiente y resolución de la discrepancia de visibilidad U7. No se declaran corridas nuevas de motor ni incremento de n.
+
+
+### Addendum CAPCOT — feeds y lectura de vuelta, 2026-12-04
+- El control CAPCOT recibió un segundo addendum con el resultado exacto de los tres feeds consultados: ScienceDaily RSS, Phys.org RSS y Google Trends RSS México devolvieron `Internal Error ()` y `URL is not accessible via this tool`. Google Trends Trending Now abrió con captura rastreada cinco días antes; no se utilizó como observación vigente.
+- Commit final del control `docs/briefs/2026-12-04_CONTROL_COLA.md` en feature: `3b96b7544cffb0b074f339aa349dd58da857eaf5`; blob de lectura de vuelta `78fc7bdef5bb6fde0c5d42e6fb5641468f3f9045`.
+- No se declara ejecución de `scripts/tendencias.py`, ingesta XML, DOI Crossref verificado ni candidato/slot nuevo.
