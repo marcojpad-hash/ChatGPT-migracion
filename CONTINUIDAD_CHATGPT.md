@@ -644,3 +644,13 @@ Clasificación: EJECUTADO = consultas y corrección mecánica; VERIFICADO = comm
 - El control CAPCOT recibió un segundo addendum con el resultado exacto de los tres feeds consultados: ScienceDaily RSS, Phys.org RSS y Google Trends RSS México devolvieron `Internal Error ()` y `URL is not accessible via this tool`. Google Trends Trending Now abrió con captura rastreada cinco días antes; no se utilizó como observación vigente.
 - Commit final del control `docs/briefs/2026-12-04_CONTROL_COLA.md` en feature: `3b96b7544cffb0b074f339aa349dd58da857eaf5`; blob de lectura de vuelta `78fc7bdef5bb6fde0c5d42e6fb5641468f3f9045`.
 - No se declara ejecución de `scripts/tendencias.py`, ingesta XML, DOI Crossref verificado ni candidato/slot nuevo.
+
+
+## Run operador — 2026-12-04, relectura posterior del lote CAPCOT
+
+- En capcot-capsulas-imaginantes/feature/capcot-video-discovery-continuity se releyeron los 12 storyboards obligatorios del 5–7 nov. Se conservaron los QA narrativos ya registrados: Venus 88 PASS y arena cantante 94 PASS; los otros diez siguen FAIL (72–83). Los doce archivos mantienen 7–8 escenas, 170–221 palabras, approved_assets=[] y export.render_status=NOT_GENERATED; no incluyen asset_filename por escena.
+- No se repitió la puntuación ni se modificaron los storyboards: el QA existente está fechado 18-nov y no se detectó motivo para sustituirlo. Los hashes actuales quedaron registrados en docs/briefs/2026-12-04_CONTROL_COLA.md.
+- Commit CAPCOT: 4c9687dcb3476ddd5113ee3f09a605647d91c332; blob de lectura de vuelta: 1ee7efbb9154d67cf4c3f40a63f249400a94d6b7.
+- En Motor U7 se verificó que casos/fabrica/preparar_entrada_solo.py existe en alterno/cameo-pesos y declara salida limitada a entrada.json + entrada.sha256; no se ejecutó. El F007 histórico continúa con fuentes secundarias y sin custodia independiente verificable; no se abrió destino/custodia ni se incrementó n.
+- motor-u6-storage continúa visible como público, en discrepancia con su documentación de privacidad. No se escribieron archivos ni se publicaron datos operativos nuevos en ese repositorio.
+- EJECUTADO Y VERIFICADO: relectura de 12 JSON; actualización del control CAPCOT; lectura de vuelta con blob coincidente. PENDIENTE: validación estructural ejecutable y DOI/Crossref, auditoría individual restante de backlog/salidas/historial, cohorte U7 nueva con fuente primaria y custodio independiente, y resolución de la discrepancia de visibilidad antes de cualquier escritura U7.
