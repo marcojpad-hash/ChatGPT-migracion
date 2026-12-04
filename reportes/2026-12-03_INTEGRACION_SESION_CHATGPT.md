@@ -10,7 +10,7 @@
 | Capacidad | Estado | Evidencia / límite |
 |---|---|---|
 | GitHub: lectura | CONFIRMADO | Lectura de archivos en ChatGPT-migracion/main y memoria-compartida/main; también se consultaron contratos de orquestador-central/main. |
-| GitHub: escritura | DISPONIBLE, prueba de escritura pendiente en este registro | El conector expone acciones de creación/actualización de archivos. No se debe confundir la disponibilidad de la acción con una escritura verificada. |
+| GitHub: escritura | CONFIRMADO | Se creó esta ficha en ChatGPT-migracion/main; commit 25b323a3e0376f27c773b81c5decdd732ad13403. |
 | Web/investigación | CONFIRMADO | Herramienta de búsqueda web disponible en esta sesión. |
 | Ejecución local de código | DISPONIBLE, no probada en esta tarea | Python y herramientas de contenedor están expuestas; no equivalen a ejecución en los runners de los repositorios. |
 | GitHub Actions / runner de Motor U6 o CAPCOT | NO_PROBADO | No se ejecutó ningún workflow ni runner en esta comprobación. |
@@ -39,7 +39,7 @@
 - No se modificaron permisos, secretos, ramas protegidas ni repositorios especializados.
 
 ## Pendientes verificables
-1. Confirmar una escritura de esta sesión y releer el archivo desde GitHub.
+1. Releer esta ficha desde GitHub después de la escritura; la creación fue aceptada y devolvió el commit indicado.
 2. Completar un handoff real con otra sesión/modelo y acuse observable.
 3. Probar desde otra sesión la lectura de los tres repositorios principales.
 4. Revalidar automatizaciones y conectores externos en el entorno donde se usan.
