@@ -606,3 +606,8 @@ Clasificación: EJECUTADO = consultas y corrección mecánica; VERIFICADO = comm
 - **VERIFICADO:** commit y lectura de vuelta del control CAPCOT; hashes y diferencias de Bennu; QA FAIL/43; resultado exploratorio SUCCESS del 2-dic.
 - **INFERENCIA:** no hay promoción segura de Bennu por QA, longitud, ausencia de slot y producción preexistente.
 - **PENDIENTE:** barrido integral restante de CAPCOT (salidas/historial y 12 IDs ya revalidados en la sección de control), pruebas locales CAPCOT/U7 y cohorte nueva con custodia independiente. No se atribuyen corridas nuevas ni incremento de n.
+
+
+### Adenda de verificación — 2026-12-03 20:39 CDMX
+- Se releyeron los 12 storyboards canónicos del lote 5–7-nov en feature. Resultado confirmado: 2 PASS (Venus 88, arena cantante 94), 10 FAIL; los 12 tienen `approved_assets=[]` y `export.render_status=NOT_GENERATED`. No se modificaron los JSON ni se promovieron.
+- El control CAPCOT recibió tabla de lectura de vuelta y blobs de los 12 archivos: commit `fdf2b9cf968cd9ea8889182438d09848624a9a9d`, blob verificado `ceb48bd397efab4c23ab2ca00d49510b5f1090bf`; lectura de vuelta confirmó las 12 filas.
