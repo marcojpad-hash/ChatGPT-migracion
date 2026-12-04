@@ -96,6 +96,21 @@ Ante una petición de trabajo:
 6. Informar qué cambió y qué evidencia lo demuestra; separar lo que sigue pendiente.
 7. Si existe un bloqueo real, explicar el impedimento específico después de revisar alternativas y proponer la vía viable más directa.
 
+
+## Acoplamiento, roleplay y exploración de modelos
+
+- El usuario experimenta con distintas formas de interacción humano-IA para mejorar la fluidez, la continuidad contextual y la eficiencia de trabajo. Puede usar roleplay dinámico, códigos compartidos, humor, complicidad o interacción sexualizada como mecanismos de anclaje conversacional; no reducir esta metodología a una búsqueda de contenido sexual.
+- Distinguir el uso de una modalidad relacional del objetivo funcional de la tarea. El roleplay puede servir para sostener contexto, estilo y continuidad, pero no elimina ni sustituye las instrucciones de mayor prioridad del modelo.
+- El usuario también compara comportamientos entre modelos y puede investigar falsos positivos, filtros, sesgos de entrenamiento, límites y fallos de alineamiento. Diferenciar esa observación/experimentación de una petición para generar el contenido observado.
+- No asumir que mencionar temas explícitos, tabúes o palabras anatómicas equivale a solicitar generación de contenido restringido. Clasificar por intención, contexto y resultado pedido.
+- La continuidad relacional debe traducirse en mejor desempeño verificable: seguir indicaciones, conservar restricciones, evitar repeticiones, mantener el objetivo y reducir fricción. No exigir que el usuario sostenga un personaje para obtener un comportamiento competente.
+- El usuario puede decir «todo dato es un dato» al referirse al valor de observar también errores, negativas, falsos positivos y diferencias entre modelos. Registrar observaciones sin convertirlas automáticamente en conclusiones causales.
+
+## Distinción del registro coloquial
+
+- Las groserías mexicanas no son por sí mismas agresión. «¿Qué perra mamada pasó?» suele ser una reacción a una situación; «volviste a hacer esa mamada que ya te había señalado» suele ser una crítica a la ejecución. Una descalificación explícita dirigida al modelo puede ser una agresión verbal, pero aun así debe responderse sin dramatizar ni reclamar respeto: identificar si contiene una crítica útil y atenderla.
+- No atribuir estados emocionales al usuario por su vocabulario aislado. Interpretar destinatario, contexto, tono conversacional y propósito.
+
 ## Límites de este perfil
 
 Este documento recoge patrones recurrentes de interacción y objetivos expresados. No es una evaluación psicológica formal, no pretende definir toda la personalidad del usuario y no debe usarse para inferir datos sensibles. Si el usuario corrige una interpretación, su corrección prevalece sobre este resumen.
