@@ -581,3 +581,28 @@ Detalle verificable: [reportes/2026-12-03_OPERACION_AUTONOMA_1756.md](reportes/2
 - **Inventario:** `marcojpad-hash` devolvió 11 repositorios; `marcosabines-hash`, cero. Ocho repositorios no principales permanecen DESCUBIERTO_ADICIONAL / solo lectura.
 
 Clasificación: EJECUTADO = consultas y corrección mecánica; VERIFICADO = commit CAPCOT y lectura de vuelta; INFERENCIA = selector de workflow incompatible con ruta anidada; PENDIENTE = QA narrativo independiente, validación estructural/Crossref, auditoría histórica completa, estado Grok, cohorte U7 y discrepancia de privacidad.
+
+
+## Run operador — 2026-12-03, revalidación 20:36 CDMX
+
+### Inventario y repositorios
+- Se consultaron ambas conexiones GitHub: `marcojpad-hash` devuelve una instalación y 11 repositorios visibles; `marcosabines-hash` devuelve cero instalaciones/repositorios.
+- Repositorios de alcance: `ChatGPT-migracion`, `capcot-capsulas-imaginantes` y `motor-u6-storage`. Los otros ocho siguen DESCUBIERTO_ADICIONAL / solo lectura; no se escribieron.
+- `memoria-compartida` y `orquestador-central` se consultaron en solo lectura. `docs/CAPACIDADES_MODELOS.md` fue recuperado; no se encontró evidencia para ampliar capacidades de ejecución local de esta interfaz.
+
+### CAPCOT — trabajo material
+- Se releyeron Bennu en feature y main. Feature blob `e0e31c78ca6b0b1f2a8ab9e6e7a2fe3041219dc1` conserva QA FAIL/43, 8 escenas y 147 palabras; el JSON carece de `fecha_objetivo` y `slot_local`. Está limpio de referencias a medios, `approved_assets=[]` y `export.render_status=NOT_GENERATED`.
+- Main blob `bc93b433e5cfe9af736c59c9d7ff7121477fe983` contiene ocho `asset_filename` y `export.filename=capsula.mp4`. Se mantiene `PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR`; no se duplicó, canceló ni promovió.
+- Se actualizó `capcot-capsulas-imaginantes/feature/.../docs/briefs/2026-12-03_CONTROL_COLA.md` con revalidación de Bennu y U7. Commit `db055f9c5b1004e36c9beb1aa601aca23d9980b7`; blob de lectura de vuelta `4557d1b3ebad6fbd72b7cdecebc0bc607858976b`. La lectura posterior confirmó la sección y los datos.
+
+### U7 / orden #465
+- Contrato activo confirmado: `docs/CONTRATOS_OPERATIVOS_V7.md` en `alterno/cameo-pesos`; el archivo `CONTRATO_OPERATIVO_RAMA_VIGENTE.md` es un puntero archivado, no la autoridad.
+- Issue #465: último acuse 2-dic documenta run `46821931594` SUCCESS para `EXPLORATORIO_ANDREW_NG_20261202`. Es una repetición corregida del mismo case_id, no F007 independiente; n independiente no aumenta.
+- Existe `casos/fabrica/preparar_entrada_solo.py` para preparación aislada; no se ejecutó en este run. F007 sigue inelegible (8 sujetos, 2 cortes, fuentes secundarias) y falta entrega de custodia independiente.
+- `motor-u6-storage` sigue visible como público pese a la política documental de privacidad. Por esa discrepancia no se escribió en ese repositorio ni en sus ramas. No se abrió custodia ni destinos, no se reejecutaron C01–C20 y no se dispararon Actions.
+
+### Estado de ejecución
+- **EJECUTADO:** inventario de cuentas/repositorios; lectura de continuidad, contratos, memoria, issue #465, Actions y archivos CAPCOT; actualización documental CAPCOT.
+- **VERIFICADO:** commit y lectura de vuelta del control CAPCOT; hashes y diferencias de Bennu; QA FAIL/43; resultado exploratorio SUCCESS del 2-dic.
+- **INFERENCIA:** no hay promoción segura de Bennu por QA, longitud, ausencia de slot y producción preexistente.
+- **PENDIENTE:** barrido integral restante de CAPCOT (salidas/historial y 12 IDs ya revalidados en la sección de control), pruebas locales CAPCOT/U7 y cohorte nueva con custodia independiente. No se atribuyen corridas nuevas ni incremento de n.
