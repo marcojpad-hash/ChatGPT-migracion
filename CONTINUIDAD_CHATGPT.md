@@ -611,3 +611,30 @@ Clasificación: EJECUTADO = consultas y corrección mecánica; VERIFICADO = comm
 ### Adenda de verificación — 2026-12-03 20:39 CDMX
 - Se releyeron los 12 storyboards canónicos del lote 5–7-nov en feature. Resultado confirmado: 2 PASS (Venus 88, arena cantante 94), 10 FAIL; los 12 tienen `approved_assets=[]` y `export.render_status=NOT_GENERATED`. No se modificaron los JSON ni se promovieron.
 - El control CAPCOT recibió tabla de lectura de vuelta y blobs de los 12 archivos: commit `fdf2b9cf968cd9ea8889182438d09848624a9a9d`, blob verificado `ceb48bd397efab4c23ab2ca00d49510b5f1090bf`; lectura de vuelta confirmó las 12 filas.
+
+
+## Run operador — 2026-12-04, corte 12:01 CDMX
+
+### Inventario GitHub
+- Se consultaron las dos conexiones disponibles. `marcojpad-hash` devolvió 11 repositorios visibles; `marcosabines-hash` devolvió cero. No se interpretó el resultado vacío como error.
+- Repositorios principales: `ChatGPT-migracion`, `capcot-capsulas-imaginantes`, `motor-u6-storage`.
+- Ocho adicionales, clasificados DESCUBIERTO_ADICIONAL / solo lectura: `orquestador-central`, `red-teaming-safety-u6`, `agente-cero-costo`, `baterias-tokens`, `baterias-memoria`, `memoria-compartida`, `microserie-heredera-sadtalker`, `microserie-heredera-voces`.
+- Memoria compartida, índice y política de privacidad consultados. `orquestador-central` se mantuvo solo lectura.
+
+### CAPCOT
+- Se releyó `docs/briefs/2026-12-04_CONTROL_COLA.md` y se añadió una revalidación de dos paquetes fechados 4-dic encontrados en main, commit main observado `cfd1690f0ee0a3349e0f70b7e923ac79ee7aed9c`.
+- Commit de actualización del control en feature: `15c0286480dea62b52e2579678847e583e6d1262`; blob de lectura de vuelta `a7428e0d14969a653d139f0c79cb7f0d54050f4f`.
+- Balto/Togo tiene MP4 y video_id preexistentes; Stanford tiene programación 18:00 CDMX preexistente. Ambos se clasifican PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR. Los dos estados Grok devolvieron 404 y se clasifican RECEPCION_GROK_NO_CONFIRMADA. Ninguno se promovió ni se duplicó.
+- El inventario feature de las 02:01 no contenía proyectos del 4-dic; main sí contiene esos dos paquetes. Se conserva main en solo lectura. No se asignó un slot nuevo ni se declaró libre 23:30.
+
+### Motor U7 — slug histórico motor-u6-storage
+- Se confirmó en `alterno/cameo-pesos` que la autoridad vigente es `docs/CONTRATOS_OPERATIVOS_V7.md`; `CONTRATO_OPERATIVO_RAMA_VIGENTE.md` es un puntero archivado.
+- La ruta entry-only `casos/fabrica/preparar_entrada_solo.py` existe y su contrato limita la escritura a entrada + hash. No se ejecutó con F007, que sigue inelegible por fuentes secundarias y falta de custodia independiente.
+- Issue #465 conserva el acuse del 2-dic: un caso exploratorio Andrew Ng verificado, pero cero F007 independientes certificables. No se abrió custodia ni se reejecutaron C01–C20.
+- El repositorio aparece público en el inventario actual, en contradicción con su documentación de privacidad. No se escribió en U7 ni en sus ramas; no se divulgaron datos operativos nuevos allí.
+
+### Clasificación
+- **EJECUTADO:** consultas de inventario, lectura de contratos/memoria/issue y revalidación de dos paquetes CAPCOT en main.
+- **VERIFICADO:** commit CAPCOT `15c0286480dea62b52e2579678847e583e6d1262` y blob de lectura de vuelta `a7428e0d14969a653d139f0c79cb7f0d54050f4f`.
+- **INFERENCIA:** no existe transición segura a handoff ni asignación de slot con la evidencia de producción/programación y la reconciliación parcial disponible.
+- **PENDIENTE:** barrido individual restante de proyectos/salidas/historial CAPCOT; ejecución de validador estructural y Crossref; conciliación completa de slots; custodia independiente y resolución de la discrepancia de visibilidad U7. No se declaran corridas nuevas de motor ni incremento de n.
