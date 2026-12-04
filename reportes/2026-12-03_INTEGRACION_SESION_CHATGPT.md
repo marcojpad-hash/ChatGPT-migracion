@@ -27,9 +27,13 @@
 ## Arquitectura respetada
 - ChatGPT-migracion conserva continuidad transversal, handoffs y registro operativo; no contiene código canónico de los proyectos.
 - memoria-compartida es el gate universal y la memoria durable.
-- motor-u6-storage conserva la autoridad de Motor U6; la rama de trabajo vigente documentada es alterno/cameo-pesos y main es solo consulta.
-- capcot-capsulas-imaginantes conserva la autoridad CAPCOT; la rama de trabajo documentada es feature/capcot-video-discovery-continuity.
+- motor-u6-storage conserva la autoridad del proyecto cuyo nombre operativo vigente es Motor U7 (el slug U6 se conserva por compatibilidad); la rama operativa es alterno/cameo-pesos. FEEDME_ACTUALIZADO.md y docs/CONTRATOS_OPERATIVOS_V7.md son la entrada y autoridad actuales; el archivo CONTRATO_OPERATIVO_RAMA_VIGENTE.md está archivado y explícitamente no es autoridad.
+- capcot-capsulas-imaginantes conserva la autoridad CAPCOT; se comprobó lectura de AGENTS.md y README.md en feature/capcot-video-discovery-continuity. El README asigna a ChatGPT investigación/preproducción textual y montaje de respaldo bajo sus límites; no autoriza sustituir a Grok ni publicar.
 - orquestador-central permanece fuera del alcance de escritura. No se ha afirmado que esté desplegado ni que coordine workers.
+
+## Acceso especializado comprobado
+- Motor U7: lectura confirmada de AGENTS.md, FEEDME_ACTUALIZADO.md y docs/CONTRATOS_OPERATIVOS_V7.md en alterno/cameo-pesos. El contrato vigente se identifica como Motor U7, consolidado el 2026-11-26; el slug motor-u6-storage es histórico/de compatibilidad. El archivo CONTRATO_OPERATIVO_RAMA_VIGENTE.md se declara archivado y no operativo.
+- CAPCOT: lectura confirmada de AGENTS.md y README.md en feature/capcot-video-discovery-continuity. No se ejecutó ni modificó ningún flujo CAPCOT.
 
 ## Resultado de integración
 - Se recuperaron y leyeron las reglas transversales y los contratos pertinentes en GitHub.
