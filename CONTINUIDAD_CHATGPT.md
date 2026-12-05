@@ -654,3 +654,12 @@ Clasificación: EJECUTADO = consultas y corrección mecánica; VERIFICADO = comm
 - En Motor U7 se verificó que casos/fabrica/preparar_entrada_solo.py existe en alterno/cameo-pesos y declara salida limitada a entrada.json + entrada.sha256; no se ejecutó. El F007 histórico continúa con fuentes secundarias y sin custodia independiente verificable; no se abrió destino/custodia ni se incrementó n.
 - motor-u6-storage continúa visible como público, en discrepancia con su documentación de privacidad. No se escribieron archivos ni se publicaron datos operativos nuevos en ese repositorio.
 - EJECUTADO Y VERIFICADO: relectura de 12 JSON; actualización del control CAPCOT; lectura de vuelta con blob coincidente. PENDIENTE: validación estructural ejecutable y DOI/Crossref, auditoría individual restante de backlog/salidas/historial, cohorte U7 nueva con fuente primaria y custodio independiente, y resolución de la discrepancia de visibilidad antes de cualquier escritura U7.
+
+
+## Actualización operativa — 2026-12-05 05:58 CDMX
+
+Registro material: [reportes/2026-12-05_OPERACION_AUTONOMA.md](reportes/2026-12-05_OPERACION_AUTONOMA.md).
+
+- **CAPCOT:** radar del 5-dic creado y releído en `feature/capcot-video-discovery-continuity` (commit `d72424a97c3f6f61432b94d757912cfc0a15f18`). Tres candidatos primarios publicados el 4-dic; DOI visibles en Nature, Crossref pendiente. No se ejecutó el script de RSS/Trends por falta de runtime. No se asignó slot: main ya contiene proyectos del 5-dic (Dian Fossey y Asch); no se creó storyboard ni cola. Bennu conserva QA FAIL 43/100; recepción Grok no confirmada (estado 404).
+- **Motor:** el contrato único de `alterno/cameo-pesos` es Motor U7; el contrato raíz anterior está archivado. Ya existe ruta entry-only (`preparar_entrada_solo.py` + workflow Z90) pero no se usó: F007 sigue con referencias secundarias y sin custodia independiente entregada. Issue #465 continúa abierto; su cuerpo conserva nomenclatura U6 histórica. No se ejecutaron corridas ni se incrementó n. Run de auditoría Actions `47510843790` completado con éxito, sin ser corrida del motor.
+- **Inventario GitHub:** conexión `marcojpad-hash` muestra 12 repositorios; `marcosabines-hash` no muestra instalaciones ni repositorios. Adicionales siguen solo lectura. Se detectó discrepancia: GitHub marca `orquestador-central` como público, mientras el corte previo lo describía como privado; no se escribió allí.
