@@ -663,3 +663,13 @@ Registro material: [reportes/2026-12-05_OPERACION_AUTONOMA.md](reportes/2026-12-
 - **CAPCOT:** radar del 5-dic creado y releído en `feature/capcot-video-discovery-continuity` (commit `d72424a97c3f6f61432b94d757912cfc0a15f18`). Tres candidatos primarios publicados el 4-dic; DOI visibles en Nature, Crossref pendiente. No se ejecutó el script de RSS/Trends por falta de runtime. No se asignó slot: main ya contiene proyectos del 5-dic (Dian Fossey y Asch); no se creó storyboard ni cola. Bennu conserva QA FAIL 43/100; recepción Grok no confirmada (estado 404).
 - **Motor:** el contrato único de `alterno/cameo-pesos` es Motor U7; el contrato raíz anterior está archivado. Ya existe ruta entry-only (`preparar_entrada_solo.py` + workflow Z90) pero no se usó: F007 sigue con referencias secundarias y sin custodia independiente entregada. Issue #465 continúa abierto; su cuerpo conserva nomenclatura U6 histórica. No se ejecutaron corridas ni se incrementó n. Run de auditoría Actions `47510843790` completado con éxito, sin ser corrida del motor.
 - **Inventario GitHub:** conexión `marcojpad-hash` muestra 12 repositorios; `marcosabines-hash` no muestra instalaciones ni repositorios. Adicionales siguen solo lectura. Se detectó discrepancia: GitHub marca `orquestador-central` como público, mientras el corte previo lo describía como privado; no se escribió allí.
+
+
+## Actualización operativa — 2026-12-05 16:02 CDMX
+
+Registro material: [run 11 — operación autónoma 16:02](reportes/2026-12-05_OPERACION_AUTONOMA_RUN11_1602.md), commit `3e56159677520ee27398c6b324ada8d0b284f6e1`; blob releído `62a155a2ebc36452da0935a6d7217340d892cb4f`.
+
+- **CAPCOT:** Actions recientes verificadas: trabajador de cola #47573290576 en main, completed/success; CI PR #3 #47570202651 en feature, completed/success. No equivalen a recepción Grok ni a producción del backlog. `cola/estado/` sigue ausente en feature (404). Bennu conserva QA FAIL 43/100. No se asignó otro slot ni se creó paquete.
+- **Motor U7:** revalidada la ruta entry-only y sus pruebas en `alterno/cameo-pesos`; inspección estática, no test ejecutado. F007 sigue inelegible por fuentes secundarias y falta de custodia entregada. Última auditoría Actions #47558529093 en main, success; no es corrida predictiva. No se incrementó n.
+- **Continuidad:** el handoff GPT-6 del 3-dic registra acuse de esta sesión, pero la prueba cruzada con tercera sesión y conectores sigue parcial.
+- **Inventario:** dos conexiones consultadas; una instalación/12 repositorios en `marcojpad-hash`, cero en `marcosabines-hash`. La discrepancia pública de `orquestador-central` persiste; permanece solo lectura.
