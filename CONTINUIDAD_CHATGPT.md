@@ -683,3 +683,13 @@ Registro: [reportes/2026-12-05_OPERACION_AUTONOMA_18-03.md](reportes/2026-12-05_
 - CAPCOT: el radar 5-dic ya existía y no se duplicó. En main, solo lectura, se verificó Dian Fossey con render.log de 88.77 s y Asch con programación 18:00 CDMX; ambos bloquean un tercer paquete para esa fecha. Los estados Grok de ambos devolvieron 404: recepción no confirmada. No se ejecutaron RSS/Trends ni Crossref, no se creó storyboard y no se modificaron datos.
 - Motor: contrato único de `alterno/cameo-pesos` declara U7; el contrato raíz está archivado. Existe ruta entry-only y gate Z90 con revisión V2, pero F007 continúa con ocho sujetos y fuentes secundarias; sin cohorte nueva apta y custodia independiente no se prepara ni se corre. No se incrementó n ni se tocaron canónicos.
 - Estados, evidencia y límites detallados en el reporte enlazado.
+
+
+## Operación autónoma — 2026-12-06, run 14
+
+Registro detallado y verificado: [reportes/2026-12-06_OPERACION_AUTONOMA_RUN14.md](reportes/2026-12-06_OPERACION_AUTONOMA_RUN14.md), commit `3d0e90c121d2c8ebd6bf68a868ea75e0906d53c2`; blob releído `38fc1cc4c9e94fcec885b4f6c6b2c58a40399a29`.
+
+- GitHub: 11 repositorios visibles en `marcojpad-hash`, cero en `marcosabines-hash`; ocho adicionales en solo lectura. Se confirma la discrepancia de visibilidad pública de `motor-u6-storage` frente a sus documentos de privacidad; no se escribieron datos operativos allí.
+- CAPCOT: feature no tiene paquete del 6-dic; main ya contiene producción/programación del día según la revalidación anterior. Último CI de validación feature observado: #46526348748 (30-nov). Backlog anterior al 21-nov y validación DOI/runtime siguen pendientes. No hubo promoción ni redispatch.
+- U7: contrato vigente `docs/CONTRATOS_OPERATIVOS_V7.md`; issue #465 abierto. Los runs #46821708052/#46821931594 son exploratorios del mismo case_id, no F007 independiente. Transporte entry-only continúa bloqueado; n independiente no aumenta.
+- Sin cambios en motores, datos CAPCOT, estados Grok, workflows, permisos, secretos, custodias ni ramas protegidas.
