@@ -673,3 +673,13 @@ Registro material: [run 11 — operación autónoma 16:02](reportes/2026-12-05_O
 - **Motor U7:** revalidada la ruta entry-only y sus pruebas en `alterno/cameo-pesos`; inspección estática, no test ejecutado. F007 sigue inelegible por fuentes secundarias y falta de custodia entregada. Última auditoría Actions #47558529093 en main, success; no es corrida predictiva. No se incrementó n.
 - **Continuidad:** el handoff GPT-6 del 3-dic registra acuse de esta sesión, pero la prueba cruzada con tercera sesión y conectores sigue parcial.
 - **Inventario:** dos conexiones consultadas; una instalación/12 repositorios en `marcojpad-hash`, cero en `marcosabines-hash`. La discrepancia pública de `orquestador-central` persiste; permanece solo lectura.
+
+
+## Actualización operativa — 2026-12-05 18:03 CDMX
+
+Registro: [reportes/2026-12-05_OPERACION_AUTONOMA_18-03.md](reportes/2026-12-05_OPERACION_AUTONOMA_18-03.md).
+
+- Se verificaron dos conexiones GitHub: `marcosabines-hash` sin repositorios/instalaciones; `marcojpad-hash` con 12 repositorios y una instalación. Ocho repositorios adicionales quedaron clasificados como solo lectura. Persiste la discrepancia: `orquestador-central` aparece público en GitHub aunque la documentación previa lo describía privado; no se escribió allí.
+- CAPCOT: el radar 5-dic ya existía y no se duplicó. En main, solo lectura, se verificó Dian Fossey con render.log de 88.77 s y Asch con programación 18:00 CDMX; ambos bloquean un tercer paquete para esa fecha. Los estados Grok de ambos devolvieron 404: recepción no confirmada. No se ejecutaron RSS/Trends ni Crossref, no se creó storyboard y no se modificaron datos.
+- Motor: contrato único de `alterno/cameo-pesos` declara U7; el contrato raíz está archivado. Existe ruta entry-only y gate Z90 con revisión V2, pero F007 continúa con ocho sujetos y fuentes secundarias; sin cohorte nueva apta y custodia independiente no se prepara ni se corre. No se incrementó n ni se tocaron canónicos.
+- Estados, evidencia y límites detallados en el reporte enlazado.
