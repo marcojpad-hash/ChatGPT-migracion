@@ -693,3 +693,10 @@ Registro detallado y verificado: [reportes/2026-12-06_OPERACION_AUTONOMA_RUN14.m
 - CAPCOT: feature no tiene paquete del 6-dic; main ya contiene producción/programación del día según la revalidación anterior. Último CI de validación feature observado: #46526348748 (30-nov). Backlog anterior al 21-nov y validación DOI/runtime siguen pendientes. No hubo promoción ni redispatch.
 - U7: contrato vigente `docs/CONTRATOS_OPERATIVOS_V7.md`; issue #465 abierto. Los runs #46821708052/#46821931594 son exploratorios del mismo case_id, no F007 independiente. Transporte entry-only continúa bloqueado; n independiente no aumenta.
 - Sin cambios en motores, datos CAPCOT, estados Grok, workflows, permisos, secretos, custodias ni ramas protegidas.
+
+
+## Verificación complementaria CAPCOT — 2026-12-06
+
+- Se creó y releyó [docs/briefs/2026-12-06_CONTROL_COLA.md](https://github.com/marcojpad-hash/capcot-capsulas-imaginantes/blob/feature/capcot-video-discovery-continuity/docs/briefs/2026-12-06_CONTROL_COLA.md), commit `b2627024de699f7423f076e15a93fc4a6bbc10c3`, blob verificado `77c40025714351f2bb3e35b427ba10379331ee76`.
+- Inventario recursivo main: tres proyectos del 6-dic. Koko ya tiene render/QA/publicación; Bennu programa 17:15 CDMX; Genovese programa 18:00 CDMX. Feature no tiene proyectos del día. Resultado: NO_ASIGNAR_SLOT / NO_CREAR_STORYBOARD; no redispatchar ni cancelar.
+- El workflow de feature sigue sin aceptar el paquete heredado anidado del 9-nov porque el selector exige JSON plano de primer nivel. No hay estado Grok individual del día; RECEPCION_GROK_NO_CONFIRMADA. No se dispararon Actions ni se enviaron payloads.
