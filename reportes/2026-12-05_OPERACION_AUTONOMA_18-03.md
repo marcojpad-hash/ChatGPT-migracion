@@ -3,7 +3,7 @@
 ## Resultado de esta pasada
 
 ### Descubrimiento GitHub
-- Consultadas ambas conexiones: `marcosabines-hash` devolvió 0 repositorios y 0 instalaciones; `marcojpad-hash` devolvió 12 repositorios y una instalación (selección `all`).
+- Consultadas ambas conexiones: `marcosabines-hash` devolvió 0 repositorios y 0 instalaciones; `marcojpad-hash` devolvió 11 repositorios y una instalación (selección `all`).
 - Principales confirmados: `ChatGPT-migracion/main`, `capcot-capsulas-imaginantes/feature/capcot-video-discovery-continuity`, `motor-u6-storage` con rama de trabajo `alterno/cameo-pesos`.
 - Adicionales visibles, solo lectura: `orquestador-central`, `red-teaming-safety-u6`, `agente-cero-costo`, `baterias-tokens`, `baterias-memoria`, `memoria-compartida`, `microserie-heredera-sadtalker`, `microserie-heredera-voces`.
 - Discrepancia de privacidad persistente: GitHub devuelve `orquestador-central` como público, mientras documentación/continuidad previa lo describía como privado. No se escribió allí ni se transmitieron datos operativos sensibles.
