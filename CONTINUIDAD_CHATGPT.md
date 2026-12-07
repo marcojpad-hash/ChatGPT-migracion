@@ -748,3 +748,13 @@ Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN17.md](reportes/2
 - **Privacidad:** persiste la discrepancia de visibilidad pública de `motor-u6-storage` frente a documentación que exige tratamiento privado. No se escribió en U7 ni se alteraron permisos.
 - La enumeración GitHub de esta sesión devolvió 11 entradas en la cuenta `marcojpad-hash`, pero el conector omitió `full_name` en los objetos normalizados; la cuenta `marcosabines-hash` devolvió cero. Los nombres nominales adicionales se conservan en el inventario del run16.
 - No se tocaron datos CAPCOT, estados Grok, colas, medios, custodias, motores canónicos, catálogo 244, pesos, FREEZE, PRs, secretos, permisos, ramas ni workflows. La auditoría completa del backlog CAPCOT y los 12 IDs del lote 5–7 nov no quedó cerrada en este run.
+
+
+## Operación autónoma — 2026-12-07, run 19
+
+Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN19.md](reportes/2026-12-07_OPERACION_AUTONOMA_RUN19.md), commit `b0385635c60623ce9e00ff5f46e6a0461b22e5ae`; lectura de vuelta confirmada, blob `e3d1014375995b0f02cf69666e2f4f6f8f1cc081`.
+
+- GitHub: `marcosabines-hash` devolvió cero repositorios; `marcojpad-hash`, once. Ocho adicionales continúan clasificados DESCUBIERTO_ADICIONAL y en solo lectura.
+- CAPCOT: se verificó producción preexistente de Tsavo con video_id `-CueX5o0wHU`, uploadStatus uploaded, privacidad private, publishAt 7-dic 12:00 CDMX y render medido de 89.17 s. Advertencia audiovisual: cortinilla invade zona segura inferior. No redispatchar. Los otros proyectos del 7-dic no tienen acuse Grok individual verificable; ausencia de estado = RECEPCION_GROK_NO_CONFIRMADA.
+- U7: contrato vigente leído en `docs/CONTRATOS_OPERATIVOS_V7.md`; Issue #465 sigue OPEN. No hay evidencia de nueva corrida independiente certificada; no se incrementó n ni se abrió custodia/destinos.
+- Sin escrituras en CAPCOT main, U7 main/rama activa, memoria compartida ni repositorios adicionales. Sin cambios a datos, permisos, secretos, medios o publicaciones.
