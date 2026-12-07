@@ -727,3 +727,13 @@ Registro detallado y verificado: [reportes/2026-12-06_OPERACION_AUTONOMA_RUN14.m
 - **INFERENCIA:** no existe autorización factual para crear storyboard nuevo el 6-dic ni para una corrida ciega U7.
 - **PENDIENTE:** lectura de los archivos CAPCOT activos restantes y auditoría histórica recursiva; ejecución real de RSS/Trends y Crossref; auditoría individual de estados Grok/producción para backlog; transporte entry-only autorizado y cohorte con fuente primaria/custodia independiente. La discrepancia de visibilidad impide nuevas escrituras operativas en U7 hasta resolverla.
 - No se modificaron CAPCOT, U7, memoria compartida ni repositorios adicionales. No se tocaron datos JSON canónicos, estados Grok, colas, motores, catálogo, custodias, secretos, permisos, ramas ni workflows.
+
+
+## Operación autónoma — 2026-12-06, run 16
+
+Registro detallado: [reportes/2026-12-06_OPERACION_AUTONOMA_RUN16.md](reportes/2026-12-06_OPERACION_AUTONOMA_RUN16.md), commit `9f760573af82a2468629e87c8e714806c9aa221b`.
+
+- GitHub: 11 repositorios visibles en `marcojpad-hash`; cero en `marcosabines-hash`. Ocho repositorios adicionales continúan solo lectura. Persiste la discrepancia de visibilidad pública de `motor-u6-storage`; no se escribieron datos operativos ni se cambiaron permisos.
+- CAPCOT: contrato/Plan/Receta/Guía/Flujo y radar/control del 6-dic revisados. No hay slot adicional respaldado: main contiene producción o programación para Koko, Bennu y Genovese; no se creó storyboard ni se redispatchó. RSS/Crossref no ejecutados desde runtime local.
+- U7: contrato único vigente `docs/CONTRATOS_OPERATIVOS_V7.md`; tablero #465 sigue PENDIENTE e issue #465 OPEN. Dossiers biográficos recientes siguen parciales. El preparador entry-only está presente, pero no se ejecutó ni se verificó transporte/custodia. Corridas independientes nuevas: 0 en este run.
+- Sin cambios en CAPCOT, U7, memoria compartida ni repositorios adicionales. No se tocaron main de U7, canónicos, catálogo 244, datos, custodias, estados Grok, workflows, secretos ni permisos.
