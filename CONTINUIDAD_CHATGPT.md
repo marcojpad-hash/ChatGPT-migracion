@@ -741,7 +741,7 @@ Registro detallado: [reportes/2026-12-06_OPERACION_AUTONOMA_RUN16.md](reportes/2
 
 ## Operación autónoma — 2026-12-07, run 17
 
-Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN17.md](reportes/2026-12-07_OPERACION_AUTONOMA_RUN17.md), commit `6eccbb52982da91df1714e59affdf4659926ba61`.
+Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN17.md](reportes/2026-12-07_OPERACION_AUTONOMA_RUN17.md), commit `cec0b794aa90b3395c1665aaebb6eba80a8390a7`.
 
 - **CAPCOT:** radar 7-dic creado y leído de vuelta en `feature/capcot-video-discovery-continuity`, commit `fece7fd14de40dd165e9378234f8f082ac99ddc4`. Cuatro artículos primarios recientes documentados; Crossref/resolvedor no accesibles desde la herramienta, por lo que no se creó storyboard ni se asignó slot. Las diez fuentes RSS y Google Trends RSS devolvieron `URL is not accessible via this tool`; no se afirma caída en origen. Cuatro estados Grok del 7-dic devolvieron 404 en main y feature: RECEPCION_GROK_NO_CONFIRMADA. Producción/programación existente en main no se duplicó.
 - **U7:** contrato vigente confirmado como `docs/CONTRATOS_OPERATIVOS_V7.md`; el contrato raíz está archivado. La gate Z90 activa implementa cálculo y validación biográfica. `preparar_entrada_solo.py` existe, pero no se ejecutó; Issue #465 sigue OPEN y sin entrega verificable de custodia independiente. Corridas F007+ independientes nuevas: 0.
