@@ -25,3 +25,7 @@
 - **VERIFICADO:** radar leído de vuelta; errores exactos de acceso; 4 estados Grok 404 en ambas ramas; Issue #465 OPEN; contrato V7 y preparador entry-only presentes.
 - **INFERENCIA:** no hay base para promover storyboard ni certificar nuevas corridas independientes.
 - **PENDIENTE:** Crossref/resolvedor; deduplicación exhaustiva y auditoría backlog CAPCOT (incluidos 12 IDs); completar fuente primaria y custodia independiente U7; resolver discrepancia de privacidad antes de nuevas escrituras U7.
+
+## Auditoría de handoff CAPCOT
+- Workflow `.github/workflows/capcot-grok-dispatch.yml` leído completo (blob `47bbd228cfce5a1d402dc952e283e8d0f8e37030`). El push escucha solo `cola/entrada/*.json`; el selector de cambios exige exactamente un JSON plano de primer nivel. El workflow escribe un marker `pending` en `handoffs/grok_inbox/`; ese marker no es recepción Grok ni sustituye `cola/estado/<id>.json`. El webhook es opcional y exige ambos secretos, pero no se inspeccionaron valores.
+- Se leyeron el contrato de estado Grok, el validador estructural, la plantilla, catálogo de estilos, rotación, cama sonora y manifiesto SFX. No se disparó workflow ni se envió payload.
