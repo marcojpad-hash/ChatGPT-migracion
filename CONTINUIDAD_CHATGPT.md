@@ -737,3 +737,14 @@ Registro detallado: [reportes/2026-12-06_OPERACION_AUTONOMA_RUN16.md](reportes/2
 - CAPCOT: contrato/Plan/Receta/Guía/Flujo y radar/control del 6-dic revisados. No hay slot adicional respaldado: main contiene producción o programación para Koko, Bennu y Genovese; no se creó storyboard ni se redispatchó. RSS/Crossref no ejecutados desde runtime local.
 - U7: contrato único vigente `docs/CONTRATOS_OPERATIVOS_V7.md`; tablero #465 sigue PENDIENTE e issue #465 OPEN. Dossiers biográficos recientes siguen parciales. El preparador entry-only está presente, pero no se ejecutó ni se verificó transporte/custodia. Corridas independientes nuevas: 0 en este run.
 - Sin cambios en CAPCOT, U7, memoria compartida ni repositorios adicionales. No se tocaron main de U7, canónicos, catálogo 244, datos, custodias, estados Grok, workflows, secretos ni permisos.
+
+
+## Operación autónoma — 2026-12-07, run 17
+
+Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN17.md](reportes/2026-12-07_OPERACION_AUTONOMA_RUN17.md), commit `6eccbb52982da91df1714e59affdf4659926ba61`.
+
+- **CAPCOT:** radar 7-dic creado y leído de vuelta en `feature/capcot-video-discovery-continuity`, commit `fece7fd14de40dd165e9378234f8f082ac99ddc4`. Cuatro artículos primarios recientes documentados; Crossref/resolvedor no accesibles desde la herramienta, por lo que no se creó storyboard ni se asignó slot. Las diez fuentes RSS y Google Trends RSS devolvieron `URL is not accessible via this tool`; no se afirma caída en origen. Cuatro estados Grok del 7-dic devolvieron 404 en main y feature: RECEPCION_GROK_NO_CONFIRMADA. Producción/programación existente en main no se duplicó.
+- **U7:** contrato vigente confirmado como `docs/CONTRATOS_OPERATIVOS_V7.md`; el contrato raíz está archivado. La gate Z90 activa implementa cálculo y validación biográfica. `preparar_entrada_solo.py` existe, pero no se ejecutó; Issue #465 sigue OPEN y sin entrega verificable de custodia independiente. Corridas F007+ independientes nuevas: 0.
+- **Privacidad:** persiste la discrepancia de visibilidad pública de `motor-u6-storage` frente a documentación que exige tratamiento privado. No se escribió en U7 ni se alteraron permisos.
+- La enumeración GitHub de esta sesión devolvió 11 entradas en la cuenta `marcojpad-hash`, pero el conector omitió `full_name` en los objetos normalizados; la cuenta `marcosabines-hash` devolvió cero. Los nombres nominales adicionales se conservan en el inventario del run16.
+- No se tocaron datos CAPCOT, estados Grok, colas, medios, custodias, motores canónicos, catálogo 244, pesos, FREEZE, PRs, secretos, permisos, ramas ni workflows. La auditoría completa del backlog CAPCOT y los 12 IDs del lote 5–7 nov no quedó cerrada en este run.
