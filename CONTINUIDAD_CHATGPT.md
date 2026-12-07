@@ -769,3 +769,13 @@ Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN20.md](reportes/2
 - U7: la ruta contractual antigua está archivada y remite a `docs/CONTRATOS_OPERATIVOS_V7.md`, que se leyó como autoridad. F007 continúa con ocho sujetos, dos cortes y fuentes secundarias Wikipedia; no es cohorte independiente. Se leyó runner/gate: la implementación de gate declara revisión V2, mientras PR #8 sigue OPEN. No se preparó ni ejecutó caso, no se incrementó n, no se abrió custodia.
 - Memoria compartida: protocolo, índice y política se leyeron en el repositorio correcto; la ruta anidada homónima dentro de motor-u6-storage devolvió 404.
 - La auditoría CAPCOT integral de los 12 IDs históricos y la cohorte U7 con fuentes primarias/custodio independiente siguen pendientes; no se presentaron como completadas.
+
+
+## Actualización operativa — 2026-12-07, run 22
+
+Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN22.md](reportes/2026-12-07_OPERACION_AUTONOMA_RUN22.md).
+
+- GitHub: reconsultadas ambas conexiones; `marcojpad-hash` devuelve 11 repositorios visibles y `marcosabines-hash` 0 instalaciones/repositorios. Los repositorios fuera del alcance siguen DESCUBIERTO_ADICIONAL y en solo lectura.
+- CAPCOT: workflow de dispatch confirmado como profundidad 1 (`cola/entrada/*.json`, `find -maxdepth 1`). Actions Semgrep 47868663646 y 47868544543 fallan por 40 findings bloqueantes/1,617 archivos; el upload SARIF fue skipped, así que no se conocen ubicaciones/reglas individuales. No se ejecutó RSS/Trends ni Crossref y no se inventaron resultados. Auditoría 12 IDs 5–7 nov sigue pendiente.
+- U7: corregido en `motor-u6-storage/alterno/cameo-pesos/DELEGACIONES.md` el diagnóstico histórico obsoleto sobre Z90: el runner estándar ya invoca la gate y el test biográfico existe; no se ejecutó pytest. F007 sigue no apto por fuentes secundarias; `preparar_z(semillas, destinos)` continúa mezclando preparador/custodio. Cero corridas nuevas.
+- Commits verificados: tablero U7 `494b1fa3b741047c930a71a9a5db21795e505407` (blob releído `c420babc6ff5aca94dbdb235b65171e3d1da48f3)); este registro `e41601179ffa19bfd80d25ded734e96b54ff30c0` (blob `78e8edd69321ea65bd89cf66e2a2a79b3d309d86`).
