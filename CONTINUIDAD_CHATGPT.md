@@ -758,3 +758,14 @@ Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN19.md](reportes/2
 - CAPCOT: se verificó producción preexistente de Tsavo con video_id `-CueX5o0wHU`, uploadStatus uploaded, privacidad private, publishAt 7-dic 12:00 CDMX y render medido de 89.17 s. Advertencia audiovisual: cortinilla invade zona segura inferior. No redispatchar. Los otros proyectos del 7-dic no tienen acuse Grok individual verificable; ausencia de estado = RECEPCION_GROK_NO_CONFIRMADA.
 - U7: contrato vigente leído en `docs/CONTRATOS_OPERATIVOS_V7.md`; Issue #465 sigue OPEN. No hay evidencia de nueva corrida independiente certificada; no se incrementó n ni se abrió custodia/destinos.
 - Sin escrituras en CAPCOT main, U7 main/rama activa, memoria compartida ni repositorios adicionales. Sin cambios a datos, permisos, secretos, medios o publicaciones.
+
+
+## Actualización operativa — 2026-12-07, run 20
+
+Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN20.md](reportes/2026-12-07_OPERACION_AUTONOMA_RUN20.md), commit de reporte `6cad7638f5d1688b67a229b30be4fd13e8725b02`.
+
+- Reconsultadas ambas conexiones GitHub: `marcojpad-hash` = 11 repositorios y una instalación; `marcosabines-hash` = 0 repositorios/instalaciones. Ocho adicionales continúan solo lectura.
+- CAPCOT: releídos contratos editoriales, staging, QA en frío, workflow y script de tendencias en la rama feature. El workflow por push solo detecta `cola/entrada/*.json`; no se disparó. El control del 7-dic no se encontró en feature (404); no se infirió inexistencia en main ni se duplicó. El run 19 ya registró producción/programación en main para Tsavo y tres proyectos; se conserva NO REDISPATCH hasta reconciliar ramas y backlog.
+- U7: la ruta contractual antigua está archivada y remite a `docs/CONTRATOS_OPERATIVOS_V7.md`, que se leyó como autoridad. F007 continúa con ocho sujetos, dos cortes y fuentes secundarias Wikipedia; no es cohorte independiente. Se leyó runner/gate: la implementación de gate declara revisión V2, mientras PR #8 sigue OPEN. No se preparó ni ejecutó caso, no se incrementó n, no se abrió custodia.
+- Memoria compartida: protocolo, índice y política se leyeron en el repositorio correcto; la ruta anidada homónima dentro de motor-u6-storage devolvió 404.
+- La auditoría CAPCOT integral de los 12 IDs históricos y la cohorte U7 con fuentes primarias/custodio independiente siguen pendientes; no se presentaron como completadas.
