@@ -784,7 +784,7 @@ Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN22.md](reportes/2
 ## Operación autónoma — 2026-12-07, verificación complementaria
 
 ### Inventario y autoridad
-- **GitHub verificado en esta sesión:** conexión `marcosabines-hash`: cero instalaciones/cuentas instaladas y cero repositorios devueltos. Conexión `marcojpad-hash`: una cuenta instalada y 11 repositorios visibles en la primera página. Los tres repositorios de alcance están presentes; `orquestador-central`, `agente-cero-costo`, `memoria-compartida`, `red-teaming-safety-u6`, `baterias-tokens`, `baterias-memoria` y los dos repositorios `microserie-heredera-*` permanecen DESCUBIERTO_ADICIONAL / solo lectura.
+- **GitHub verificado en esta sesión:** conexión `marcosabines-hash`: cero instalaciones/cuentas instaladas y cero repositorios devueltos. Conexión `marcojpad-hash`: una cuenta instalada y 11 repositorios visibles en la primera página. Los tres repositorios de alcance están presentes; `orquestador-central`, `red-teaming-safety-u6`, `agente-cero-costo`, `baterias-tokens`, `baterias-memoria`, `memoria-compartida` y los dos repositorios `microserie-heredera-*` permanecen DESCUBIERTO_ADICIONAL / solo lectura.
 - **U7:** el archivo raíz `CONTRATO_OPERATIVO_RAMA_VIGENTE.md` está archivado y remite a `docs/CONTRATOS_OPERATIVOS_V7.md`, única autoridad vigente (consolidación 2026-11-26). La rama `alterno/cameo-pesos` existe. `DELEGACIONES.md` conserva #465 como PENDIENTE.
 - **Privacidad:** el inventario GitHub confirma que `motor-u6-storage` es público, mientras el protocolo transversal exige tratar los datos operativos conforme a privacidad/minimización. No se escribieron datos operativos en U7 ni se cambiaron permisos. Issue #465 se consultó en solo lectura.
 
