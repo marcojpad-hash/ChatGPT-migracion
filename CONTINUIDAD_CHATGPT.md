@@ -779,3 +779,30 @@ Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN22.md](reportes/2
 - CAPCOT: workflow de dispatch confirmado como profundidad 1 (`cola/entrada/*.json`, `find -maxdepth 1`). Actions Semgrep 47868663646 y 47868544543 fallan por 40 findings bloqueantes/1,617 archivos; el upload SARIF fue skipped, así que no se conocen ubicaciones/reglas individuales. No se ejecutó RSS/Trends ni Crossref y no se inventaron resultados. Auditoría 12 IDs 5–7 nov sigue pendiente.
 - U7: corregido en `motor-u6-storage/alterno/cameo-pesos/DELEGACIONES.md` el diagnóstico histórico obsoleto sobre Z90: el runner estándar ya invoca la gate y el test biográfico existe; no se ejecutó pytest. F007 sigue no apto por fuentes secundarias; `preparar_z(semillas, destinos)` continúa mezclando preparador/custodio. Cero corridas nuevas.
 - Commits verificados: tablero U7 `494b1fa3b741047c930a71a9a5db21795e505407` (blob releído `c420babc6ff5aca94dbdb235b65171e3d1da48f3)); este registro `e41601179ffa19bfd80d25ded734e96b54ff30c0` (blob `78e8edd69321ea65bd89cf66e2a2a79b3d309d86`).
+
+
+## Operación autónoma — 2026-12-07, verificación complementaria
+
+### Inventario y autoridad
+- **GitHub verificado en esta sesión:** conexión `marcosabines-hash`: cero instalaciones/cuentas instaladas y cero repositorios devueltos. Conexión `marcojpad-hash`: una cuenta instalada y 11 repositorios visibles en la primera página. Los tres repositorios de alcance están presentes; `orquestador-central`, `agente-cero-costo`, `memoria-compartida`, `red-teaming-safety-u6`, `baterias-tokens`, `baterias-memoria` y los dos repositorios `microserie-heredera-*` permanecen DESCUBIERTO_ADICIONAL / solo lectura.
+- **U7:** el archivo raíz `CONTRATO_OPERATIVO_RAMA_VIGENTE.md` está archivado y remite a `docs/CONTRATOS_OPERATIVOS_V7.md`, única autoridad vigente (consolidación 2026-11-26). La rama `alterno/cameo-pesos` existe. `DELEGACIONES.md` conserva #465 como PENDIENTE.
+- **Privacidad:** el inventario GitHub confirma que `motor-u6-storage` es público, mientras el protocolo transversal exige tratar los datos operativos conforme a privacidad/minimización. No se escribieron datos operativos en U7 ni se cambiaron permisos. Issue #465 se consultó en solo lectura.
+
+### CAPCOT — corte del 7-dic
+- Se releeyeron el Plan Maestro, contrato unificado, QA narrativo en frío, flujo, contrato Grok, receta, guía y workflow de dispatch en la rama feature.
+- El radar `docs/briefs/2026-12-07_RADAR_CAPCOT.md` ya existe (blob `aa3c9966a2860a2dfc3143585d3dba4cb1e95ad5`); registra cuatro artículos y declara Crossref/resolvedor pendientes, RSS/Trends inaccesibles desde la herramienta y producción preexistente en main. No se duplicó el radar ni se creó storyboard.
+- El control `docs/briefs/2026-12-07_CONTROL_COLA.md` existe (blob `4b598d4ff2516a16f6a104d5b47b149b0302e88a`). Reporta ausencia de paquete 7-dic en feature y conflictos/producción en main, incluido diamantes cuánticos en cola y Tsavo con render/QA/publicación. No redispatchar ni duplicar.
+- Workflow releído: el selector acepta únicamente `cola/entrada/*.json` en primer nivel; los markers del buzón no equivalen a recepción Grok. No se disparó workflow, no se enviaron payloads y no se tocaron `data/*.json`.
+- La auditoría reportada en el control es estática; no acredita ejecución del validador estructural ni `--check-doi`. La revisión narrativa separada debe permanecer FAIL/0 si no hay auditor distinto y pasada en frío real.
+
+### U7 — corte de ejecución
+- Se releyeron el contrato V7, tablero `DELEGACIONES.md`, plan de lote independiente y comentarios recientes de issue #465.
+- El tablero conserva el bloqueo de cohorte independiente: F007 original sigue con ocho sujetos, dos cortes y fuentes secundarias; los dossiers alternativos visibles en el bus siguen parciales y requieren fuentes primarias fechadas/cortes completos. No se abrió custodia ni destinos.
+- El preparador entry-only existe, pero el transporte hacia runner y el destino sellado por custodio independiente no están acreditados en esta revisión. No se ejecutó runner, no se generó RESULT/RECIBO/CEB y no aumentó n. No se calcularon top-1/top-3 del Motor U7.
+- La gate Z90 está descrita como integrada en la ruta U7; en este run fue inspección documental, no ejecución de pytest ni corrida del motor.
+
+### Clasificación del run
+- **EJECUTADO:** consultas GitHub de cuentas/repositorios, lecturas de contratos/continuidad, lectura de issue #465 y comentarios, lectura de radar/control CAPCOT y verificación de ramas.
+- **VERIFICADO:** existencia y hashes de radar/control 7-dic; contrato U7 vigente; #465 OPEN/PENDIENTE en tablero; ausencia de autorización factual para duplicar producción o declarar cohorte independiente.
+- **PENDIENTE:** auditoría integral de los 12 IDs del 5–7 nov y backlog CAPCOT no queda cerrada por el control del día; ejecución real de RSS/Trends y Crossref; auditoría individual de estados Grok/medios; entrega de cohorte elegible y custodia independiente para U7.
+- **No se hicieron escrituras** en CAPCOT, U7, memoria compartida ni repositorios adicionales. No se modificaron ramas, workflows, secretos, permisos, canónicos, pesos, catálogo 244, FREEZE, datos, custodias ni publicaciones.
