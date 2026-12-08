@@ -806,3 +806,8 @@ Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN22.md](reportes/2
 - **VERIFICADO:** existencia y hashes de radar/control 7-dic; contrato U7 vigente; #465 OPEN/PENDIENTE en tablero; ausencia de autorización factual para duplicar producción o declarar cohorte independiente.
 - **PENDIENTE:** auditoría integral de los 12 IDs del 5–7 nov y backlog CAPCOT no queda cerrada por el control del día; ejecución real de RSS/Trends y Crossref; auditoría individual de estados Grok/medios; entrega de cohorte elegible y custodia independiente para U7.
 - **No se hicieron escrituras** en CAPCOT, U7, memoria compartida ni repositorios adicionales. No se modificaron ramas, workflows, secretos, permisos, canónicos, pesos, catálogo 244, FREEZE, datos, custodias ni publicaciones.
+
+
+## Operación autónoma — 2026-12-07 22:00 CDMX
+
+Bitácora verificada: [2026-12-07_OPERACION_AUTONOMA_2200.md](reportes/2026-12-07_OPERACION_AUTONOMA_2200.md). Se confirmó el estado de las dos conexiones GitHub y 11 repositorios en marcojpad-hash; se clasificaron ocho adicionales como solo lectura. CAPCOT: radar/control del 7-dic preexistentes; diamantes en main ya tiene copia de cola anidada y programación 17:15 CDMX, pero no estado Grok ni medios verificados; se clasificó como NOT_DISPATCHABLE, PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR y CONFLICTO_DE_SLOT_ENTRE_RAMAS. U7: el contrato vigente es docs/CONTRATOS_OPERATIVOS_V7.md; entry-only y gate Z90 V2 están implementados, pero no hay cohorte F007 independiente con fuentes primarias y destino sellado. No se escribió en motor-u6-storage por discrepancia de privacidad (repositorio público frente a documentación que lo clasifica privado).
