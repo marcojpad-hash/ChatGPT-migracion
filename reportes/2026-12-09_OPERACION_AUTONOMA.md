@@ -25,3 +25,33 @@
 - **INFERENCIA:** no es seguro crear un storyboard nuevo sin reconciliar slot/rotación con main y resolver DOI; no hay cohorte U7 certificable acreditada en las fuentes leídas.
 - **PENDIENTE:** completar auditoría individual del backlog CAPCOT y los 12 IDs contra main/salidas/programación/estados Grok; ejecutar runtime RSS/Trends/Crossref cuando exista entorno; resolver discrepancia de visibilidad U7 antes de cualquier escritura; preparar casos nuevos solo con fuentes primarias y custodia independiente.
 - No se modificaron secretos, permisos, ramas, main de CAPCOT, datos editoriales, motores canónicos, catálogo 244, custodia, workflows ni publicación.
+
+
+## Verificación complementaria — 2026-12-09 03:57 CDMX
+
+### Inventario GitHub
+- Se consultaron ambas conexiones y sus instalaciones: `marcosabines-hash` devolvió 0 instalaciones y 0 repositorios; `marcojpad-hash` devolvió 1 instalación y 11 repositorios visibles en la página consultada.
+- Repositorios de alcance presentes: `ChatGPT-migracion`, `capcot-capsulas-imaginantes`, `motor-u6-storage`.
+- Adicionales en solo lectura: `orquestador-central`, `red-teaming-safety-u6`, `agente-cero-costo`, `baterias-tokens`, `baterias-memoria`, `memoria-compartida`, `microserie-heredera-sadtalker`, `microserie-heredera-voces`.
+- La instalación de la segunda conexión no existe; no se infiere inexistencia de repositorios fuera de las cuentas consultadas.
+
+### CAPCOT
+- Rama `feature/capcot-video-discovery-continuity`: releídos README, Plan Maestro, `scripts/tendencias.py`, workflow de dispatch y QA narrativo en frío.
+- Radar `docs/briefs/2026-12-09_RADAR_CAPCOT.md` ya existe (blob `025290cc022f73bea22bec67f9f3772766d48d9c`): cuatro candidatos, todos con DOI/Crossref pendiente o metadatos incompletos; el documento declara NO_CREAR_STORYBOARD. No se duplicó ni se reescribió.
+- Issue #17 registra el díptico Noctámbulos/Pachita como guiones y fuentes entregados, montaje pendiente. El commit más reciente relevante es `dee3e20a5f1d1e02c14f4d6cf8ed93edf70c15de`; los storyboards se añadieron en commits `484f8a6` y `259b29f`. Las rutas exactas indicadas por el issue bajo `cola/entrada/<id>/storyboard.json` devolvieron 404 al fetch directo; los estados individuales también devolvieron 404. Clasificación: RECEPCION_GROK_NO_CONFIRMADA; no se asume dispatch ni recepción. No se modificó la cola ni se disparó el workflow.
+- El workflow inspeccionado solo detecta `cola/entrada/*.json` a profundidad 1 en push; workflow_dispatch permite selección manual. No se disparó ni se enviaron payloads.
+- No se ejecutó `scripts/tendencias.py`: esta sesión carece de runtime conectado al repo. No se afirmó consulta real de RSS/Trends ni Crossref.
+
+### Motor U7
+- Rama `alterno/cameo-pesos` confirmada. El archivo raíz `CONTRATO_OPERATIVO_RAMA_VIGENTE.md` está archivado; remite a `docs/CONTRATOS_OPERATIVOS_V7.md`, que fue leído como autoridad. `DELEGACIONES.md` conserva #465 pendiente.
+- Issue #465 de `agente-cero-costo` sigue OPEN; consultado en solo lectura. No se abrió custodia ni `destinos_lote_F007.py`.
+- Relectura del código de `casos/fabrica/fabrica.py` confirma que el flujo de fábrica incluye apertura de desenlaces y evaluación; no se invocó ningún comando. La gate Z90 actual sí contiene cálculo biográfico y validaciones R8 de nacimiento, Z90, cortes y ventanas; esto es inspección de código, no prueba ejecutada.
+- No se ejecutaron casos ni se incrementó n: no se verificó entrega de cohorte independiente con fuentes primarias y custodia sellada por un actor distinto. La orden #465 no exime esas compuertas.
+- Discrepancia de privacidad sigue vigente: GitHub devuelve `motor-u6-storage` como público, aunque la continuidad documenta tratamiento privado. No se escribió en U7 ni se cambiaron permisos.
+
+### Clasificación
+- **EJECUTADO:** inventario de cuentas/instalaciones/repositorios; lecturas de contratos y documentos; consultas de Issues #17 y #465; lectura de commits recientes; inspección de la gate Z90 y fábrica.
+- **VERIFICADO:** hashes de archivos leídos; radar existente; workflow de profundidad 1; issue #17 y commits del paquete; contrato V7 y tablero; estado OPEN de #465.
+- **INFERENCIA:** el paquete Pachita no debe redispatcharse desde la evidencia actual; la recepción no está confirmada porque faltan estados individuales y las rutas referidas por el issue no se recuperaron.
+- **PENDIENTE:** localizar los storyboards Pachita por el árbol/commit exacto y auditar producción/salidas/main antes de cualquier handoff; runtime para RSS/Trends/Crossref; cohorte U7 elegible con fuentes primarias y custodia independiente.
+- No se alteraron datos editoriales, main de CAPCOT, estados Grok, workflows, secretos, permisos, motores canónicos, catálogo 244, custodias ni publicaciones.
