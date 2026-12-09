@@ -811,3 +811,9 @@ Registro detallado: [reportes/2026-12-07_OPERACION_AUTONOMA_RUN22.md](reportes/2
 ## Operación autónoma — 2026-12-07 22:00 CDMX
 
 Bitácora verificada: [2026-12-07_OPERACION_AUTONOMA_2200.md](reportes/2026-12-07_OPERACION_AUTONOMA_2200.md). Se confirmó el estado de las dos conexiones GitHub y 11 repositorios en marcojpad-hash; se clasificaron ocho adicionales como solo lectura. CAPCOT: radar/control del 7-dic preexistentes; diamantes en main ya tiene copia de cola anidada y programación 17:15 CDMX, pero no estado Grok ni medios verificados; se clasificó como NOT_DISPATCHABLE, PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR y CONFLICTO_DE_SLOT_ENTRE_RAMAS. U7: el contrato vigente es docs/CONTRATOS_OPERATIVOS_V7.md; entry-only y gate Z90 V2 están implementados, pero no hay cohorte F007 independiente con fuentes primarias y destino sellado. No se escribió en motor-u6-storage por discrepancia de privacidad (repositorio público frente a documentación que lo clasifica privado).
+
+## Operación autónoma — ampliación 2026-12-09
+
+- Reporte actualizado y verificado: [reportes/2026-12-09_OPERACION_AUTONOMA.md](reportes/2026-12-09_OPERACION_AUTONOMA.md), commit `0737a98d806b4ab678718b05571c6aa23eb4ca8e`.
+- CAPCOT Pachita: los dos storyboards están en `main`, pero no en la rama operativa; 6 escenas cada uno, sin mapa/gráfico ni ambiente/SFX, y con referencias a assets/export filename no generados. No hay estados Grok ni salida en las rutas consultadas. No se duplicó ni promovió.
+- U7: código Z90 R8 actual implementa cálculo y ventanas biográficas; F007 no cumple independencia ni fuente primaria. No se ejecutó ni se contó.
