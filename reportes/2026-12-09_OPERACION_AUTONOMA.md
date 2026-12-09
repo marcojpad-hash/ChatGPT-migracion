@@ -74,3 +74,29 @@
 
 ### Corrección de estado
 - El paquete Pachita sí está presente en main; por tanto, no se clasifica como ausente del repositorio completo. Está ausente de la rama operativa, con estado Grok no confirmado y defectos estructurales. Mantenerlo sin redispatch/promoción hasta reconciliación autorizada.
+
+
+## Revalidación de cierre — 2026-12-09 13:56 CDMX
+
+### Privacidad y alcance GitHub
+- Se repitió la consulta de ambas conexiones: `marcosabines-hash` devuelve 0 instalaciones y 0 repositorios; `marcojpad-hash` devuelve la instalación 174841554 y 11 repositorios visibles.
+- **Corrección de discrepancia:** la API actual de GitHub devuelve `motor-u6-storage` con `private=true` y metadatos de repositorio `visibility=private`. La documentación histórica que lo describía como público queda desactualizada para este corte; no se modificaron permisos ni visibilidad.
+- Los repositorios adicionales siguen en solo lectura. `memoria-compartida` y `orquestador-central` se consultaron únicamente para contratos y política; no se escribieron.
+
+### CAPCOT
+- La rama operativa sigue en commit `ef870e66b1ef095c7665c9eb0aacf0eca8f49f90`. El último control de cola es blob `b36259c45c7109891b51f9d772385592b`; el radar del 9-dic sigue sin selección ni storyboard. No se creó ni promovió paquete.
+- El control ya documenta 99 storyboards en proyectos, 0 entradas planas, un paquete anidado no dispatchable, ausencia de estados Grok individuales, 2 PASS/10 FAIL en el lote 5–7 nov y producción preexistente en main para Biopykrete y Milgram. No se repitió QA ni se redispatchó.
+- Actions: el último run visible de la rama es el validador Kuroshio #30 (30-nov, SUCCESS); no equivale a dispatch ni recepción Grok.
+- El radar conserva Crossref/resolvedor pendiente. La consulta directa a los tres endpoints Crossref intentados desde esta sesión devolvió literalmente `URL is not accessible via this tool`; no se marcó DOI como verificado.
+
+### Motor U7
+- Releídos contrato `docs/CONTRATOS_OPERATIVOS_V7.md` y tablero `DELEGACIONES.md` en `alterno/cameo-pesos`. HEAD actual: `494b1fa3b741047c930a71a9a5db21795e505407` (7-dic).
+- Issue #465 en `agente-cero-costo` continúa OPEN (39 comentarios; última actualización 3-dic). Se consultó en solo lectura.
+- El último run visible de Actions es `46821931594`, caso exploratorio aislado, SUCCESS (2-dic). No es corrida ciega independiente F007 ni incrementa n certificado.
+- F007 continúa inelegible según la revalidación vigente: ocho sujetos, dos cortes y fuentes secundarias; no se abrió custodia ni destinos, no se invocó fábrica ni runner y no se incrementó n. El bloqueo de transporte entry-only descrito en el tablero sigue sin resolverse por un mecanismo autorizado.
+
+### Clasificación de esta revalidación
+- **EJECUTADO:** consultas de cuentas/instalaciones/repositorios, lecturas de contratos, tablero, issue #465, HEADs y Actions.
+- **VERIFICADO:** estado privado actual de motor-u6-storage; hashes/HEADs citados; issue #465 OPEN; control CAPCOT vigente; run exploratorio U7 identificado.
+- **PENDIENTE:** resolver la compuerta Crossref/resolvedor y reconciliar slot CAPCOT con main; obtener estado individual Grok; cohorte F007 con fuentes primarias y custodia independiente más transporte entry-only verificable.
+- No se modificaron CAPCOT/main, data/*.json, estados Grok, workflows, secretos, permisos, motores canónicos, catálogo 244, pesos, candados, FREEZE, custodia ni publicaciones.
