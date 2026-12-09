@@ -55,3 +55,22 @@
 - **INFERENCIA:** el paquete Pachita no debe redispatcharse desde la evidencia actual; la recepción no está confirmada porque faltan estados individuales y las rutas referidas por el issue no se recuperaron.
 - **PENDIENTE:** localizar los storyboards Pachita por el árbol/commit exacto y auditar producción/salidas/main antes de cualquier handoff; runtime para RSS/Trends/Crossref; cohorte U7 elegible con fuentes primarias y custodia independiente.
 - No se alteraron datos editoriales, main de CAPCOT, estados Grok, workflows, secretos, permisos, motores canónicos, catálogo 244, custodias ni publicaciones.
+
+
+## Ampliación de auditoría — 2026-12-09 08:04 CDMX
+
+### CAPCOT — inspección de contenido y ramas
+- Se recuperaron ambos storyboards del díptico Pachita en `main` (solo lectura): 01 blob `8df3b44d51b411e38491de91b4a6da5f56d7ba59`; 02 blob `0df2d1f4eff05dfa7bcecad260196da287f2e9a2`. En la rama de trabajo las mismas rutas devuelven 404. Esto confirma discrepancia de ramas: no copiar ni promover desde main.
+- En main, storyboard 01: 6 escenas, 204 palabras, duración declarada 88 s; storyboard 02: 6 escenas, 196 palabras, duración declarada 85 s. Ambos incumplen el requisito de 7–9 escenas.
+- Las escenas no tienen campos `ambiente` ni `sfx`; tampoco capas de mapa ni dato/gráfico estructurado. El primer storyboard incluye `asset_filename` y `asset_type` en cada escena y ambos declaran `export.filename=capsula.mp4`, incompatibles con el contrato de no declarar medios/rutas no generados. No se ejecutó el validador estructural.
+- Se consultaron de nuevo los estados individuales y salidas en main: ambos `cola/estado/<id>.json` y ambas rutas `salidas/<id>/storyboard.json` devuelven 404. Clasificación exacta: `RECEPCION_GROK_NO_CONFIRMADA`; no hay evidencia en esas rutas de procesamiento previo. La ausencia de estos archivos no demuestra que no exista procesamiento externo.
+- DOI `10.4067/S0718-50492025000100255` resuelve a SciELO y los metadatos visibles coinciden con el título y autor del artículo. No se ejecutó una consulta directa a Crossref: estado Crossref = NO_VERIFICADO.
+- No se creó `narrative_qa`: además de fallar estructura, no se acreditó una revisión independiente del autor. No se promovió, no se disparó workflow, no se enviaron webhooks y no se tocó main.
+
+### Motor U7 — actualización del diagnóstico Z90
+- El código vigente `motor/calibracion/gate_z90.py` en `alterno/cameo-pesos` contiene `calcular_z90` desde nacimiento/muerte y validación R8 de `z_trabajo`, `z90_date`, primer corte en nacimiento, `window_start` de cada corte, cierres estrictamente crecientes y último corte exactamente en Z90. Esto corrige la descripción histórica de gate incompleta; es código inspeccionado, no suite ejecutada.
+- `semillas_lote_F007.py` continúa siendo inelegible: 8 sujetos, 2 cortes por sujeto y fuentes Wikipedia secundarias. No se abrió el archivo de destinos ni custodia, no se invocó la fábrica, no se prepararon entradas ni se incrementó n.
+- El archivo raíz `CONTRATO_OPERATIVO_RAMA_VIGENTE.md` está archivado; la autoridad real es `docs/CONTRATOS_OPERATIVOS_V7.md`.
+
+### Corrección de estado
+- El paquete Pachita sí está presente en main; por tanto, no se clasifica como ausente del repositorio completo. Está ausente de la rama operativa, con estado Grok no confirmado y defectos estructurales. Mantenerlo sin redispatch/promoción hasta reconciliación autorizada.
