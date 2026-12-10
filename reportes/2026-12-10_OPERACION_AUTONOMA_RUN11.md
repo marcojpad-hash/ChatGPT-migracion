@@ -21,7 +21,7 @@
 - No se creó storyboard nuevo, no se escribió narrative_qa, no se promovió, no se disparó workflow, no se envió webhook ni se generaron medios.
 
 ## Motor U7
-- Rama activa y HEAD observado: `alterno/cameo-pesos`, `53ddb7e820e661b31b77dec2c5bb210a85fbcd84`. `DELEGACIONES.md` releído.
+- Rama activa y HEAD final de este run: `alterno/cameo-pesos`, commit `02b2e3d766a4ebcff2f35f1c7c601787d7e8f05a`. Se añadió y releyó la nota de seguimiento 10-dic en `DELEGACIONES.md` (blob `2826c42b1c2eebe039d9e63ed58f54c93af49076`); el HEAD previo era `53ddb7e820e661b31b77dec2c5bb210a85fbcd84`.
 - Contrato vigente: `docs/CONTRATOS_OPERATIVOS_V7.md`. La gate Z90 actual calcula Z90 desde nacimiento/muerte y valida el primer corte en nacimiento, cierres crecientes, ventanas desde nacimiento y último corte en Z90. Blob observado `5d4627514e7aa33500183fc395b6795bb4fb925d`.
 - Existe `casos/fabrica/preparar_entrada_solo.py` (blob `891e37a482207399f9f929824e0935486b4b95b1`) y su suite `test_preparar_entrada_solo.py` (blob `6faa007e40a41c4648262df81302907c6c57fde6`). El preparador escribe solo entrada + SHA y rechaza claves de destino; el código de test cubre entrada-only, fuente secundaria, campos de destino, duplicados, path traversal y no sobrescritura. No se ejecutó pytest en este run.
 - Existe `.github/workflows/u7-entry-only.yml` (blob `d5976f48749e22bd5f27f8217e21801726e81496`), limitado a push de JSON nuevo/modificado en `semillas_entrada/*.json`, permiso `contents: read`, sin motor ni destino. No aparece entre los 10 runs recientes de Actions; no se disparó.
