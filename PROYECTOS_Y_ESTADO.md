@@ -613,3 +613,18 @@ Registro completo: `reportes/2026-11-22_OPERACION_AUTONOMA.md`.
 - No se modificaron CAPCOT/main, `data/*.json`, programación, cola/estado, medios, secretos ni decisiones editoriales. El detalle técnico está en el control de cola; no duplicar sus hallazgos en otros repositorios.
 
 - Revalidación PR/CI CAPCOT 27-nov: PR #15 permanece OPEN con Semgrep FAILURE (26 hallazgos; sin pruebas unitarias); PR #13 no acredita QA narrativo en frío y PR #14 espera revisión independiente posterior a la corrección. Detalle y evidencia en [CONTROL_COLA 27-nov](https://github.com/marcojpad-hash/capcot-capsulas-imaginantes/blob/feature/capcot-video-discovery-continuity/docs/briefs/2026-11-27_CONTROL_COLA.md).
+
+
+## Revalidación transversal — 2026-12-10
+
+### CAPCOT
+- Radar de investigación 10-dic creado en `feature/capcot-video-discovery-continuity`, commit final `33e78b82d7cbe6dbd3ee4e04e2c79b45615764c2`. Cuatro candidatos primarios; DOI/Crossref pendientes por endpoint inaccesible. No hay storyboard porque 23:30 no es ventana autorizada y los slots cercanos están asignados/propuestos.
+- Tres proyectos de main del 10-dic: dos Tanda 2 con agenda 00:30/01:30, y Baldr como propuesta 11-dic 12:00. Estados Grok 404: `RECEPCION_GROK_NO_CONFIRMADA`; salidas no verificables por fallo del conector. Sin QA independiente ni redispatch.
+
+### Motor U7
+- Gate Z90 completa y llamada desde `run()`; no se ejecutó la suite en este corte.
+- F007 no apto: ocho sujetos, dos cortes, Wikipedia secundaria y custodia no independiente. Muestra independiente documentada n=40; top-1/top-3 actuales no calculables.
+- Run exploratorio Andrew Ng 46821931594 verificado con artifact y hashes; no es ciego ni certificado, no incrementa n.
+- Nueva ruta de transporte entry-only añadida en `alterno/cameo-pesos`: `.github/workflows/u7-entry-only.yml`, commit `799a99c09d90e539722a820c512858b6aa85bc5c`. Solo prepara entradas y sube artifact; no ejecuta motor ni incluye destinos. No se disparó. La ruta resuelve el transporte, no la custodia.
+
+Detalle y evidencia: [Operación autónoma 2026-12-10](reportes/2026-12-10_OPERACION_AUTONOMA.md).
