@@ -817,3 +817,11 @@ Bitácora verificada: [2026-12-07_OPERACION_AUTONOMA_2200.md](reportes/2026-12-0
 - Reporte actualizado y verificado: [reportes/2026-12-09_OPERACION_AUTONOMA.md](reportes/2026-12-09_OPERACION_AUTONOMA.md), commit `0737a98d806b4ab678718b05571c6aa23eb4ca8e`.
 - CAPCOT Pachita: los dos storyboards están en `main`, pero no en la rama operativa; 6 escenas cada uno, sin mapa/gráfico ni ambiente/SFX, y con referencias a assets/export filename no generados. No hay estados Grok ni salida en las rutas consultadas. No se duplicó ni promovió.
 - U7: código Z90 R8 actual implementa cálculo y ventanas biográficas; F007 no cumple independencia ni fuente primaria. No se ejecutó ni se contó.
+
+
+## Actualización verificada — 2026-12-09 19:55 CDMX
+
+- **CAPCOT:** el HEAD de feature es `696f2de`; no contiene Hotaru. El paquete `2026-12-09_hotaru-tijeras-mtDNA` está en main, commit `6625402`, con programación 17:15 CDMX y sin MP4 verificado. No se redispatcha ni se duplica. Control actualizado y releído: commit feature `9c0a787`.
+- **Motor U7:** la gate Z90 y su invocación desde el runner estándar están presentes en `alterno/cameo-pesos`; 16 pruebas específicas existen, pero no se ejecutaron en este run. F007 continúa no apto por fuentes secundarias y falta de custodia independiente. La ruta entry-only sigue sin transporte operativo porque su salida está ignorada y el workflow depende de push. Tablero actualizado y releído: commit `469927f`.
+- **GitHub:** cuenta `marcojpad-hash` devolvió 11 repositorios visibles; `marcosabines-hash`, cero instalaciones/repositorios. Ocho repositorios adicionales permanecen en solo lectura. U7 figura privado en metadatos actuales.
+- **Registro completo:** [Operación autónoma 9-dic 19:55](reportes/2026-12-09_OPERACION_AUTONOMA_RUN11_1955.md), commit `ed92c47`; lectura de vuelta del reporte verificada.
