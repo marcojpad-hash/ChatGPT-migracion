@@ -60,3 +60,11 @@ La ruta entry-only existe (preparar_entrada_solo.py, suite y workflow), pero no 
 EJECUTADO/VERIFICADO: lectura fría y reporte CAPCOT actualizado; revalidación de R8/F007 y existencia de ruta entry-only; actualización y lectura de vuelta de DELEGACIONES.md.
 
 NO EJECUTADO: nuevas corridas U7, tests de entry-only, workflow, promoción CAPCOT, modificación de main o estados Grok. Issue #465 permanece abierto; su último comentario observado es del 3-dic, y no se emitió acuse fuera del cierre diario. No se modificaron motores canónicos, catálogo, pesos, data/*.json, custodias, secretos ni permisos.
+
+
+## Cierre complementario — verificación de vuelta
+
+- Se releyeron los 12 storyboard del lote 5–7 nov en CAPCOT feature; los 12 blob SHA coinciden con la tabla de 9-dic. No se repitió QA.
+- Se inspeccionaron pasos y logs del último run CAPCOT visible, `46526348748` / job `142228281231`: valida el expediente Kuroshio en `storyboard_only`; no contiene `--check-doi` ni `narrative_qa`. SUCCESS no se usa como evidencia de esas compuertas.
+- El informe CAPCOT quedó actualizado y releído en commit `dea8f9f07a2aa3727a6c43748a823125c3dceb1d`, blob `58291cf00f0d48317dff851e92d574a2ad4c66c3`.
+- El workflow entry-only de U7 no tuvo run asociado al commit del tablero `02f08d86226868ee5194aca940321109cbd9396a`; ese commit solo modifica `DELEGACIONES.md`, no activa el filtro de semillas JSON. No se ejecutaron pruebas ni se disparó el workflow.
