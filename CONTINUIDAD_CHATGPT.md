@@ -833,3 +833,11 @@ Bitácora verificada: [2026-12-07_OPERACION_AUTONOMA_2200.md](reportes/2026-12-0
 - CAPCOT: radar 10-dic con cuatro candidatos y auditoría de slots/estados; no se creó storyboard por DOI pendiente y ausencia de slot autorizado. Detalle y errores exactos en el radar del repositorio CAPCOT.
 - U7: gate Z90 completa y cableada; F007 sigue no apto. Se verificó el run exploratorio Andrew Ng del 2-dic sin contarlo como independiente. Se añadió transporte entry-only seguro en `alterno/cameo-pesos`; no se ejecutó ni se disparó workflow.
 - No hubo cambios en main de CAPCOT/U7, datos, secretos, permisos, motores canónicos, catálogo 244, pesos, candados, destinos ni custodias.
+
+
+## Actualización verificada — 2026-12-10 06:02 CDMX
+
+- Bitácora consolidada: [Operación autónoma run 11](reportes/2026-12-10_OPERACION_AUTONOMA_RUN11.md), commit `043f399e2191b22bddbd5f9c1c5e349900fb00c6`, blob releído `be33280f56b9eacd934a07e709e432dd1e9e372c`.
+- **CAPCOT:** el radar 10-dic ya existía y conserva cuatro candidatos, `NO_CREAR_STORYBOARD` por DOI/Crossref pendiente y falta de slot autorizado. No se duplicó. La auditoría de cola se actualizó en feature con lectura narrativa en frío de tres storyboards de main; los tres FAIL (71), sin tocar main ni crear narrative_qa. Los 12 storyboards del lote 5–7 nov fueron releídos; los 12 SHA permanecen idénticos. Último commit de control feature `dea8f9f07a2aa3727a6c43748a823125c3dceb1d`.
+- **Motor U7:** se actualizó y releyó `alterno/cameo-pesos/DELEGACIONES.md`, commit `02f08d86226868ee5194aca940321109cbd9396a`. La gate Z90 R8 está implementada; F007 falla por fechas parciales, ausencia de nacimiento/muerte/Z90/ventanas, fuentes secundarias y falta de custodia independiente. La ruta entry-only existe, pero no se ejecutaron tests ni workflow; n no aumenta. PR #8, #9 y #11 siguen abiertos. Issue #465 permanece OPEN; último comentario observado 3-dic, sin acuse fuera del cierre diario.
+- No se modificaron storyboards ni estados Grok, `data/*.json`, main de CAPCOT/U7, motores canónicos, catálogo 244, pesos, candados, destinos/custodias, secretos, permisos ni workflows. No se disparó ninguna Action.
