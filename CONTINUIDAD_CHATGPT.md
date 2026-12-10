@@ -825,3 +825,11 @@ Bitácora verificada: [2026-12-07_OPERACION_AUTONOMA_2200.md](reportes/2026-12-0
 - **Motor U7:** la gate Z90 y su invocación desde el runner estándar están presentes en `alterno/cameo-pesos`; 16 pruebas específicas existen, pero no se ejecutaron en este run. F007 continúa no apto por fuentes secundarias y falta de custodia independiente. La ruta entry-only sigue sin transporte operativo porque su salida está ignorada y el workflow depende de push. Tablero actualizado y releído: commit `469927f`.
 - **GitHub:** cuenta `marcojpad-hash` devolvió 11 repositorios visibles; `marcosabines-hash`, cero instalaciones/repositorios. Ocho repositorios adicionales permanecen en solo lectura. U7 figura privado en metadatos actuales.
 - **Registro completo:** [Operación autónoma 9-dic 19:55](reportes/2026-12-09_OPERACION_AUTONOMA_RUN11_1955.md), commit `ed92c47`; lectura de vuelta del reporte verificada.
+
+
+## Operación autónoma — 2026-12-10
+
+- Registro transversal creado y releído: [reportes/2026-12-10_OPERACION_AUTONOMA.md](reportes/2026-12-10_OPERACION_AUTONOMA.md), commit `7c8338c4df2e678a3a6019cb02f829757e8de5f0`.
+- CAPCOT: radar 10-dic con cuatro candidatos y auditoría de slots/estados; no se creó storyboard por DOI pendiente y ausencia de slot autorizado. Detalle y errores exactos en el radar del repositorio CAPCOT.
+- U7: gate Z90 completa y cableada; F007 sigue no apto. Se verificó el run exploratorio Andrew Ng del 2-dic sin contarlo como independiente. Se añadió transporte entry-only seguro en `alterno/cameo-pesos`; no se ejecutó ni se disparó workflow.
+- No hubo cambios en main de CAPCOT/U7, datos, secretos, permisos, motores canónicos, catálogo 244, pesos, candados, destinos ni custodias.
