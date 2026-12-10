@@ -35,3 +35,28 @@
 **NO EJECUTADO:** tests U7 en runtime, preparación de una nueva semilla, entrega a custodio, corrida certificada, QA narrativo independiente, promoción CAPCOT y workflows.
 
 **PENDIENTE:** primer caso nuevo U7 que reúna evidencia primaria fechada y cohorte realmente nueva; custodio independiente que reciba y selle destino; luego runner y recibos. Para CAPCOT, revisor independiente, validación estructural/DOI y recepción Grok verificable. No se alteraron motores/catálogos/pesos/candados, data/*.json, main de CAPCOT/U7, secretos, permisos, ramas ni custodias.
+
+
+## Complemento de verificación — 2026-12-10, 06:02 CDMX
+
+### CAPCOT: lectura en frío de proyectos presentes solo en main
+
+Se leyó la narración concatenada de los tres storyboards del 10-dic en main, sin consultar sus títulos, resúmenes, arcos, notas ni narrative_contract durante la evaluación:
+
+- 2026-12-10_baldr-muerdago-frazer: 8 escenas, 206 palabras, 87 s; checks T/T/T/T/F/T/F; score 71, FAIL.
+- 2026-12-10_tanda2-05_estigmas_dato: 7 escenas, 198 palabras, 88 s; checks T/T/T/T/F/T/F; score 71, FAIL.
+- 2026-12-10_tanda2-06_estigmas_ciencia: 7 escenas, 201 palabras, 88 s; checks T/F/T/T/T/T/F; score 71, FAIL.
+
+Los tres storyboards carecen de narrative_qa; dos terminan sin el cierre hablado exacto. No se escribieron campos QA en main, no se copiaron a feature y no se promovieron. La lectura y los flags detallados quedaron registrados en capcot-capsulas-imaginantes/feature/capcot-video-discovery-continuity/docs/briefs/2026-12-10_CONTROL_COLA.md, blob f3649620f8c2b4dec5fd69eb3ec8ba756f563293, commit 7b2fad4d73a91ff7ba801b90af213bfa1b655502.
+
+### Motor U7: corrección de continuidad técnica
+
+La gate Z90 de la rama alterno/cameo-pesos ya implementa R8; el bloqueo no es ausencia de código de Z90. F007 sí falla el contrato vigente: fechas parciales, sin nacimiento/muerte/Z90 ni ventanas desde nacimiento, fuentes secundarias Wikipedia y sin prueba de custodio independiente. No se abrió destino ni custodia.
+
+La ruta entry-only existe (preparar_entrada_solo.py, suite y workflow), pero no se ejecutaron pytest ni Actions. No se creó semilla ni se incrementó n. El tablero DELEGACIONES.md quedó actualizado y releído en commit 02f08d86226868ee5194aca940321109cbd9396a, blob 174c5d6091340303a7880e47847fa3bac1b08482. PR #8, #9 y #11 siguen OPEN/NOT MERGED; no se fusionó nada.
+
+### Cierre
+
+EJECUTADO/VERIFICADO: lectura fría y reporte CAPCOT actualizado; revalidación de R8/F007 y existencia de ruta entry-only; actualización y lectura de vuelta de DELEGACIONES.md.
+
+NO EJECUTADO: nuevas corridas U7, tests de entry-only, workflow, promoción CAPCOT, modificación de main o estados Grok. Issue #465 permanece abierto; su último comentario observado es del 3-dic, y no se emitió acuse fuera del cierre diario. No se modificaron motores canónicos, catálogo, pesos, data/*.json, custodias, secretos ni permisos.
