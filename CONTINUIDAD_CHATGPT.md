@@ -866,7 +866,8 @@ Bitácora verificada: [2026-12-07_OPERACION_AUTONOMA_2200.md](reportes/2026-12-0
 
 ## Revalidación verificada — 2026-12-11 01:56 CDMX
 
-- Bitácora creada y releída: [revalidación 11-dic 01:56](reportes/2026-12-11_REVALIDACION_AUTONOMA_0156.md), commit 370cc8dc2715546cf5302bb1bee8e4758ca6383d.
+- Bitácora creada y releída: [revalidación 11-dic 01:56](reportes/2026-12-11_REVALIDACION_AUTONOMA_0156.md), commit e5fa2862f1e8f4e891b2e65356ed5c77cc410dc4.
 - CAPCOT: se registró en feature el control 11-dic, commit 8a7f49823aba43aaec31cd3da06fe0869527bcb6. Piel 10-dic en main queda PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR, RECEPCION_GROK_NO_CONFIRMADA y MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO; QA narrativo en frío 57/100 FAIL. El radar 11-dic ya existía; sin storyboard nuevo.
 - U7: ruta preparar_entrada_solo.py y tests revalidados por lectura. No se ejecutaron. F007 sigue sin fuentes primarias aptas ni custodia independiente; 0 corridas nuevas, n sin incremento. No se abrió custodia ni destinos.
+- Conexiones GitHub revalidadas: marcojpad-hash devuelve 11 repositorios y marcosabines-hash devuelve cero; ocho adicionales siguen en solo lectura. Orquestador-central continúa con discrepancia documental de visibilidad.
 - No hubo escrituras en main de CAPCOT/U7, repositorios adicionales, datos, secretos o permisos; no se dispararon workflows ni se enviaron comentarios externos.
