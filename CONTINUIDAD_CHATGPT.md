@@ -862,3 +862,11 @@ Bitácora verificada: [2026-12-07_OPERACION_AUTONOMA_2200.md](reportes/2026-12-0
 - **Motor U7:** rama activa `alterno/cameo-pesos`; HEAD observado `1ee36f31a32bb9b3aac3df73391d53c820c1275a`. `DELEGACIONES.md` ya registra el corte 10-dic. Issue #465 tiene acuse del 10-dic, comentario publicado 2026-12-11 00:01:45Z (18:01 CDMX): cero casos independientes nuevos y cero incremento de n. F007 sigue rechazado por fuentes secundarias; la gate R8 y la ruta entry-only existen, pero no hay cohorte nueva primaria ni destino sellado por custodio independiente. No se ejecutó runner ni se simuló caso. C01–C20 no se tocaron.
 - **Límites:** sin cambios en main de CAPCOT/U7, `data/*.json`, motores canónicos, catálogo 244, pesos, FREEZE, custodias, secretos, permisos, workflows ni publicaciones. No se generaron medios ni se consumieron créditos.
 - **Siguiente paso verificable:** para U7, recibir caso nuevo con fuentes primarias fechadas y recibo de custodia independiente; después preparar solo entrada. Para CAPCOT, mantener sin redispatch el paquete Piel y exigir revisión narrativa independiente, estructura válida y Crossref antes de cualquier handoff.
+
+
+## Revalidación verificada — 2026-12-11 01:56 CDMX
+
+- Bitácora creada y releída: [revalidación 11-dic 01:56](reportes/2026-12-11_REVALIDACION_AUTONOMA_0156.md), commit 370cc8dc2715546cf5302bb1bee8e4758ca6383d.
+- CAPCOT: se registró en feature el control 11-dic, commit 8a7f49823aba43aaec31cd3da06fe0869527bcb6. Piel 10-dic en main queda PROCESAMIENTO_PREEXISTENTE_NO_REDISPATCHAR, RECEPCION_GROK_NO_CONFIRMADA y MEDIOS_NO_VERIFICADOS_EN_REPOSITORIO; QA narrativo en frío 57/100 FAIL. El radar 11-dic ya existía; sin storyboard nuevo.
+- U7: ruta preparar_entrada_solo.py y tests revalidados por lectura. No se ejecutaron. F007 sigue sin fuentes primarias aptas ni custodia independiente; 0 corridas nuevas, n sin incremento. No se abrió custodia ni destinos.
+- No hubo escrituras en main de CAPCOT/U7, repositorios adicionales, datos, secretos o permisos; no se dispararon workflows ni se enviaron comentarios externos.
