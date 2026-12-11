@@ -841,3 +841,13 @@ Bitácora verificada: [2026-12-07_OPERACION_AUTONOMA_2200.md](reportes/2026-12-0
 - **CAPCOT:** el radar 10-dic ya existía y conserva cuatro candidatos, `NO_CREAR_STORYBOARD` por DOI/Crossref pendiente y falta de slot autorizado. No se duplicó. La auditoría de cola se actualizó en feature con lectura narrativa en frío de tres storyboards de main; los tres FAIL (71), sin tocar main ni crear narrative_qa. Los 12 storyboards del lote 5–7 nov fueron releídos; los 12 SHA permanecen idénticos. Último commit de control feature `dea8f9f07a2aa3727a6c43748a823125c3dceb1d`.
 - **Motor U7:** se actualizó y releyó `alterno/cameo-pesos/DELEGACIONES.md`, commit `02f08d86226868ee5194aca940321109cbd9396a`. La gate Z90 R8 está implementada; F007 falla por fechas parciales, ausencia de nacimiento/muerte/Z90/ventanas, fuentes secundarias y falta de custodia independiente. La ruta entry-only existe, pero no se ejecutaron tests ni workflow; n no aumenta. PR #8, #9 y #11 siguen abiertos. Issue #465 permanece OPEN; último comentario observado 3-dic, sin acuse fuera del cierre diario.
 - No se modificaron storyboards ni estados Grok, `data/*.json`, main de CAPCOT/U7, motores canónicos, catálogo 244, pesos, candados, destinos/custodias, secretos, permisos ni workflows. No se disparó ninguna Action.
+
+
+## Operación autónoma — 2026-12-10 18:00 CDMX
+
+- Bitácora creada: [reportes/2026-12-10_OPERACION_AUTONOMA_1800.md](reportes/2026-12-10_OPERACION_AUTONOMA_1800.md). La fuente se releyó después de crearla.
+- **CAPCOT:** el radar y control del 10-dic ya estaban creados. Se mantuvieron las compuertas DOI/Crossref y slot; no hubo storyboard nuevo, promoción ni redispatch. Los tres paquetes revisados narrativamente en main fallan (71) y el lote 5–7 nov conserva sus SHA.
+- **Motor U7:** se confirmó que la ruta entry-only y su workflow existen; el workflow no se disparó. Gate Z90 R8 presente. F007 conserva ocho sujetos con fuentes secundarias y no es cohorte certificable. No se ejecutó ni se incrementó n independiente.
+- Se actualizó y verificó `alterno/cameo-pesos/DELEGACIONES.md`, commit `1ee36f31a32bb9b3aac3df73391d53c820c1275a`; acuse diario autorizado en issue #465, comentario `7604752387`, releído desde GitHub.
+- **GitHub:** una instalación y 11 repositorios visibles en `marcojpad-hash`; cero instalaciones/repositorios devueltos por `marcosabines-hash`. `motor-u6-storage` aparece actualmente privado, sin reproducir la discrepancia de visibilidad anotada el 2-dic.
+- No se modificaron canónicos, catálogo 244, pesos, FREEZE, datos, secretos, permisos, ramas, custodias ni publicaciones.
