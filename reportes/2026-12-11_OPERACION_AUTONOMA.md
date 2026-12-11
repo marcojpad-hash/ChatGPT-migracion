@@ -43,3 +43,32 @@
 4. **Privacidad:** mantener orquestador-central y demás repositorios adicionales en solo lectura mientras persista la discrepancia documental de visibilidad.
 
 **Separación de estados:** EJECUTADO = consultas y creación del radar; VERIFICADO = lectura de vuelta del radar, refs/HEAD, issue y archivos; INFERENCIA = slot 23:30 sin ocupación según árboles/registros visibles; PENDIENTE = Crossref, QA/handoff Grok, cohorte U7 y custodia independiente.
+
+
+## Ampliación de operación — 2026-12-11, corte 04:02 CDMX
+
+### Revalidación
+
+- Reconsultadas las dos conexiones GitHub. La cuenta `marcosabines-hash` devolvió cero repositorios; `marcojpad-hash` devolvió los mismos 11 repositorios visibles. Los ocho adicionales siguen en solo lectura.
+- Releídos `docs/briefs/2026-12-11_RADAR_CAPCOT.md`, el workflow `.github/workflows/capcot-grok-dispatch.yml` y `docs/GROK_STATUS_CONTRACT.md`. Los blobs coinciden con la ficha de las 00:05. No hubo cambio de radar que justificara duplicarlo.
+- La instrucción `ajustes_entre_modelos/PARA_CHATGPT_faltantes_ahora.md` es un documento operativo de noviembre, no un inventario actual de diciembre. No se usó para declarar completos los 12 IDs históricos ni para promover paquetes.
+- El workflow CAPCOT se inspeccionó estáticamente: push a `cola/entrada/*.json` puede crear handoff; el webhook depende de ambos secretos. No se ejecutó.
+- Consultado issue #465 en solo lectura. Sigue OPEN; el cuerpo mantiene la orden permanente. No se dejó comentario ni se creó un issue de acuse en esta ejecución.
+
+### Corrección de autoridad U7
+
+- Se leyó `alterno/cameo-pesos/CONTRATO_OPERATIVO_RAMA_VIGENTE.md`: se declara expresamente documento archivado y remite a `docs/CONTRATOS_OPERATIVOS_V7.md`, única autoridad contractual. Por ello prevalece U7; la etiqueta histórica U6 del repositorio no cambia la autoridad.
+- El contrato V7 y `DELEGACIONES.md` describen el proyecto como Motor U7.
+- Se releyó `casos/fabrica/semillas_lote_F007.py`: ocho sujetos, dos cortes por sujeto; las fuentes declaradas son Wikipedia/secundarias y los roles de preparador/custodio señalan al mismo actor. F007 no satisface independencia ni fuente primaria. No se abrió archivo de destinos ni custodia.
+- `casos/fabrica/README.md` documenta la ruta entry-only JSON existente, pero también establece que F007 no debe procesarse por esa ruta y que la entrada no equivale a corrida ni a cohorte certificada.
+- `motor/calibracion/gate_z90.py` en la rama activa implementa validación biográfica de Z90; el README fecha la revisión integral el 21-nov. Esto corrige la nota anterior que describía la gate como incompleta. No demuestra por sí solo que exista una corrida ciega certificada ni elimina la necesidad de custodio independiente.
+- No se ejecutó ningún preparador, runner, prueba o workflow. No se incrementó n y no se reejecutaron C01–C20.
+
+### Resultado incremental
+
+**EJECUTADO / VERIFICADO:** consultas y lecturas de vuelta de los archivos anteriores; revalidación de autoridad U7, estado F007 y contrato Grok.
+
+**NO EJECUTADO:** auditoría integral individual de todos los storyboards y los 12 IDs históricos; ejecución de `scripts/tendencias.py`; validación DOI/Crossref; QA narrativo independiente; preparación o corrida U7; workflows, webhook y publicación.
+
+**Bloqueos precisos:** la herramienta GitHub disponible permite leer/escribir archivos, pero no ejecutar el script local CAPCOT ni correr pytest/runner en el repositorio. RSS y Crossref/resolvedor ya constan inaccesibles en el radar. La preparación U7 de F007 está excluida por fuentes secundarias y falta de custodia independiente; no se intentó eludir esa separación.
+
