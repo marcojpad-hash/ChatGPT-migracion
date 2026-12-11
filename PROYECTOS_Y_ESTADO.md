@@ -628,3 +628,10 @@ Registro completo: `reportes/2026-11-22_OPERACION_AUTONOMA.md`.
 - Nueva ruta de transporte entry-only añadida en `alterno/cameo-pesos`: `.github/workflows/u7-entry-only.yml`, commit `799a99c09d90e539722a820c512858b6aa85bc5c`. Solo prepara entradas y sube artifact; no ejecuta motor ni incluye destinos. No se disparó. La ruta resuelve el transporte, no la custodia.
 
 Detalle y evidencia: [Operación autónoma 2026-12-10](reportes/2026-12-10_OPERACION_AUTONOMA.md).
+
+
+## Actualización operativa — 2026-12-11 01:56 CDMX
+
+- CAPCOT: el radar 11-dic ya estaba registrado. Se añadió la reauditoría de cola en feature: https://github.com/marcojpad-hash/capcot-capsulas-imaginantes/blob/feature/capcot-video-discovery-continuity/docs/briefs/2026-12-11_CONTROL_COLA.md. El paquete Piel 10-dic está programado en main, pero sin acuse Grok, sin salida y con medios no verificados; no redispatchar. Narrativa FAIL (57/100) y estructura textual insuficiente.
+- Motor U7: entry-only existe y se releyó su suite, sin ejecutar. F007 sigue sin fuentes primarias/custodia; no hay corrida nueva ni incremento de n. PR #8 continúa abierto/dirty; PR #39 está integrado.
+- Bitácora transversal: [revalidación 11-dic 01:56](reportes/2026-12-11_REVALIDACION_AUTONOMA_0156.md).
