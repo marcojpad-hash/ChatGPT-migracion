@@ -2,9 +2,9 @@
 
 ## Alcance y fuentes comprobadas
 
-- GitHub consultado en ambas conexiones: `marcojpad-hash` devuelve una instalación (ID 174841554) y 13 repositorios visibles; `marcosabines-hash` devuelve cero instalaciones y cero repositorios, sin error.
+- GitHub consultado en ambas conexiones: `marcojpad-hash` devuelve una instalación (ID 174841554) y 11 repositorios visibles; `marcosabines-hash` devuelve cero instalaciones y cero repositorios, sin error.
 - Repositorios principales visibles: `ChatGPT-migracion`, `capcot-capsulas-imaginantes`, `motor-u6-storage`.
-- Adicionales observados: `orquestador-central`, `red-teaming-safety-u6`, `agente-cero-costo`, `baterias-tokens`, `baterias-memoria`, `memoria-compartida`, `microserie-heredera-sadtalker`, `microserie-heredera-voces`, más los repositorios `...` [inventario completo de 13: motor-u6-storage, capcot-capsulas-imaginantes, ChatGPT-migracion, orquestador-central, red-teaming-safety-u6, agente-cero-costo, baterias-tokens, baterias-memoria, memoria-compartida, microserie-heredera-sadtalker, microserie-heredera-voces]. Todos los adicionales permanecen en solo lectura.
+- Adicionales observados: `orquestador-central`, `red-teaming-safety-u6`, `agente-cero-costo`, `baterias-tokens`, `baterias-memoria`, `memoria-compartida`, `microserie-heredera-sadtalker`, `microserie-heredera-voces`, ; inventario devuelto: motor-u6-storage, capcot-capsulas-imaginantes, ChatGPT-migracion, orquestador-central, red-teaming-safety-u6, agente-cero-costo, baterias-tokens, baterias-memoria, memoria-compartida, microserie-heredera-sadtalker y microserie-heredera-voces. Todos los adicionales permanecen en solo lectura.
 - Se leyeron continuidad, estilo, autonomía, estado de proyectos, mapa/protocolo/checklist de migración; protocolo, índice y política de privacidad compartida; contrato/capacidades de orquestador; instrucciones U6 y contrato operativo U7.
 - La rama U6 devolvió 404 para la ruta antigua `alterno/cameo-pesos/CONTRATO_OPERATIVO_RAMA_VIGENTE.md`. La autoridad vigente realmente localizada y leída es `docs/CONTRATOS_OPERATIVOS_V7.md` en `alterno/cameo-pesos`; no se escribió en main ni se cambió rama.
 
