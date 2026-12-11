@@ -38,3 +38,11 @@
 - Siguiente paso mínimo CAPCOT: no redispatchar Piel ni Pachita; resolver Crossref/fuentes y revisión independiente solo cuando exista paquete autorizado en la rama de trabajo. El radar 11-dic no autoriza storyboard sin esas compuertas.
 
 Estado: consultas y auditoría ejecutadas; registro CAPCOT creado y verificado. No se ejecutaron corridas U7 ni producción CAPCOT porque las compuertas de cohorte/custodia y de fuente/QA/handoff siguen sin cumplirse.
+
+
+## Descubrimiento GitHub revalidado
+
+- Conexión marcosabines-hash: perfil consultado; cero instalaciones y cero repositorios visibles.
+- Conexión marcojpad-hash: una instalación de la cuenta marcojpad-hash; 11 repositorios visibles: motor-u6-storage, capcot-capsulas-imaginantes, ChatGPT-migracion, orquestador-central, red-teaming-safety-u6, agente-cero-costo, baterias-tokens, baterias-memoria, memoria-compartida, microserie-heredera-sadtalker y microserie-heredera-voces.
+- Ocho repositorios adicionales fuera del alcance principal: orquestador-central, red-teaming-safety-u6, agente-cero-costo, baterias-tokens, baterias-memoria, memoria-compartida, microserie-heredera-sadtalker y microserie-heredera-voces. Permanecen solo lectura.
+- La discrepancia documental de orquestador-central (visibilidad pública actual frente a clasificación privada en documentación previa) se mantiene; no se escribieron datos allí. motor-u6-storage figura privado.
