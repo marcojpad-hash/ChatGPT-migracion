@@ -876,8 +876,8 @@ Bitácora verificada: [2026-12-07_OPERACION_AUTONOMA_2200.md](reportes/2026-12-0
 ## Revalidación operativa — 2026-12-11 05:56 CDMX
 
 - Bitácora creada en `reportes/2026-12-11_OPERACION_AUTONOMA_0556.md`, commit `74ddf204e4d856707aa3ab8ab01f5fc8ede8a02d`.
-- GitHub: la cuenta `marcojpad-hash` devuelve 13 repositorios y una instalación; `marcosabines-hash` devuelve cero. Ocho repositorios adicionales históricos siguen en solo lectura; el inventario actual también contiene los repositorios microserie y no se escribió en ninguno adicional.
+- GitHub: la cuenta `marcojpad-hash` devuelve 11 repositorios y una instalación; `marcosabines-hash` devuelve cero. Ocho repositorios adicionales históricos siguen en solo lectura; el inventario actual también contiene los repositorios microserie y no se escribió en ninguno adicional.
 - Privacidad: `orquestador-central` aparece público en el inventario actual, en contradicción con documentación que lo describe privado. Se conserva solo lectura y no se transmiten datos operativos sensibles. `motor-u6-storage` aparece privado.
 - CAPCOT: relectura del radar y control del 11-dic; cuatro candidatos, RSS/Trends RSS inaccesibles, DOI/Crossref sin verificación. Piel 10-dic en main continúa con programación preexistente, sin recepción Grok confirmada, sin medios verificados y QA narrativo FAIL 57/100. No redispatch ni storyboard nuevo.
 - U7: contrato vigente localizado en `docs/CONTRATOS_OPERATIVOS_V7.md`; ruta entry-only y suite leídas, no ejecutadas. Último run visible sigue siendo el exploratorio Andrew Ng del 2-dic. Issue #465 actualizado 11-dic 00:01:45Z, 40 comentarios; sin nueva entrega custodial independiente ni incremento de n.
-- No se modificaron CAPCOT/main, U7/main, motores canónicos, catálogo 244, pesos, FREEZE, custodias, datos, secretos, permisos ni publicaciones; no se dispararon workflows ni webhooks.
+- No se modificaron CAPCOT/main, U7/alterno/cameo-pesos, motores canónicos, catálogo 244, pesos, FREEZE, custodias, datos, secretos, permisos ni publicaciones; no se dispararon workflows ni webhooks.
