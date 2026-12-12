@@ -85,3 +85,19 @@ No se encontró conector ejecutable directo para Muse, Grok/Imaginantes, Runway,
 - El propio README documenta que Groq gratuito no sostuvo el loop de DSH: límite de 8.000 TPM, segundo llamado 429 y tres intentos sin crear el archivo de prueba. La sesión larga de agente seguía sin verificarse.
 - La alternativa Ollama local requería aproximadamente 10 GB de memoria en uso; el README indica que la VM de 7.7 GB no era suficiente. La máquina Oracle Always Free descrita es una propuesta de infraestructura, no una conexión confirmada en esta sesión.
 - Por tanto, el repositorio contiene una arquitectura de sustitución de bajo costo, pero la evidencia consultada no demuestra que hoy exista un worker autónomo funcional que reemplace a Grok Bot. El estado operativo debe revalidarse antes de depender de él.
+
+
+## 12. Revisión de acceso GitHub — actualización 2026-12-11
+Nueva comprobación realizada después de la revisión inicial:
+
+- `marcojpad-hash/capcot-capsulas-imaginantes`: visibilidad `public`; GitHub reporta `admin=true`, `maintain=true`, `push=true`, `pull=true`.
+- `marcojpad-hash/motor-u6-storage`: visibilidad `public`; GitHub reporta `admin=true`, `maintain=true`, `push=true`, `pull=true`. **La visibilidad cambió respecto de la lectura anterior de esta sesión, que lo reportaba privado.**
+- `marcojpad-hash/ChatGPT-migracion`: visibilidad `public`; GitHub reporta `admin=true`, `maintain=true`, `push=true`, `pull=true`.
+- La instalación GitHub App consultada tiene selección de repositorios `all` para la cuenta y lista eventos de issues, PR, comentarios, status y repository; no lista eventos de Actions/workflow.
+- Se pudo leer por API REST el estado de workflows individuales: CAPCOT `trabajador-cola.yml`, `orquestador.yml` y `callback-aviso.yml` figuran `active`; Motor U6 `chatgpt-startup-contract.yml` figura `active`; agente-cero-costo `github-native-agent-bus.yml` figura `active`.
+- Se pudo consultar historial de Actions asociado al HEAD actual de CAPCOT para evento `push`: `semgrep` run 446 terminó `failure` (run ID 48905717190) y `gitleaks` run 492 terminó `success` (run ID 48905717188`). Para el HEAD consultado de Motor U6 y agente-cero-costo, la consulta por ese SHA y evento `push` no devolvió runs.
+- El permiso de la app GitHub en ChatGPT sigue apareciendo como `Allow all actions`, pero la consulta de scopes concedidos devuelve una lista vacía/no registrada.
+- **Límite que no cambia:** el conector expone lecturas de workflows y runs, logs, artifacts y reintentos de jobs fallidos, pero no hay una acción disponible para disparar manualmente un workflow (`workflow_dispatch`) ni para cambiar configuración/permisos de Actions. La API GET permitió leer workflows; esto no demuestra permiso Actions:write ni permiso GitHub Workflows para crear/actualizar archivos `.github/workflows/`.
+- No se hizo una escritura de prueba dentro de `.github/workflows/`, no se dispararon workflows y no se alteraron secretos ni permisos.
+
+**Conclusión actualizada:** acceso GitHub de lectura/escritura a los repositorios confirmado; lectura de estado de Actions confirmada; ejecución manual y administración de workflows todavía no confirmadas. Los comentarios antiguos dentro de algunos YAML que dicen que la app de Muse no tenía permiso Workflows son documentación histórica, no prueba del permiso de esta conexión actual.
