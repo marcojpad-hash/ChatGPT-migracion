@@ -75,3 +75,13 @@ No se encontró conector ejecutable directo para Muse, Grok/Imaginantes, Runway,
 
 ## Resultado
 **ChatGPT: CONFIRMADO para coordinación, investigación, documentación, edición GitHub y ejecución local en sandbox. LIMITADO para administración completa de GitHub, automatización persistente, ejecución de workflows y producción audiovisual oficial. NO_PROBADO para Canva y otros conectores expuestos cuya cuenta no se ha validado.**
+
+
+## 11. Stack agente-cero-costo — comprobación documental adicional
+**Repositorio:** `marcojpad-hash/agente-cero-costo`, rama `main`, público; lectura directa verificada el 2026-12-11.
+
+- El README describe un stack con puente Groq, DeepSeek Harness (DSH), modelos locales por Ollama, orquestador y máquina Docker/VM.
+- El estado vigente publicado en `conector/ESTADO.md` está fechado 2026-11-08, versión 7. Indica que los workflows pendientes debían ser subidos por un agente con permiso Workflows; la app de Muse no tenía ese permiso en ese corte.
+- El propio README documenta que Groq gratuito no sostuvo el loop de DSH: límite de 8.000 TPM, segundo llamado 429 y tres intentos sin crear el archivo de prueba. La sesión larga de agente seguía sin verificarse.
+- La alternativa Ollama local requería aproximadamente 10 GB de memoria en uso; el README indica que la VM de 7.7 GB no era suficiente. La máquina Oracle Always Free descrita es una propuesta de infraestructura, no una conexión confirmada en esta sesión.
+- Por tanto, el repositorio contiene una arquitectura de sustitución de bajo costo, pero la evidencia consultada no demuestra que hoy exista un worker autónomo funcional que reemplace a Grok Bot. El estado operativo debe revalidarse antes de depender de él.
